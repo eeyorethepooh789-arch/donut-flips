@@ -1,9 +1,8 @@
 // Fetches prices from the public Donut.Auction MCP endpoint, writes data.json,
-// and posts new profitable flips to a Discord webhook when DISCORD_WEBHOOK_URL is set.
+// and posts flip panels to a Discord webhook when DISCORD_WEBHOOK_URL is set.
 // Runs on Node 20+ (GitHub Actions) with no dependencies.
 
 import { writeFile, readFile, mkdir } from "node:fs/promises";
-import { existsSync } from "node:fs";
 
 const API = "https://api.donut.auction/mcp";
 const DATA_FILE = "data.json";
@@ -14,7 +13,7 @@ const DEFAULT_ALERTS = {
   minProfitPerItem: 1000000,
   minProfitPerDay: 10000000,
   cooldownHours: 6,
-  maxAlertsPerRun: 5,
+  panelsPerGroup: 3,
 };
 
 async function callTool(name, args) {
@@ -85,35 +84,63 @@ async function sendAlerts(flips) {
     if (now - Date.parse(stamp) > 7 * 24 * 3600 * 1000) delete state[key];
   }
 
-  const fresh = [];
-  for (const item of flips) {
+  const entries = flips.map((item) => {
     const id = item.url?.split("/").pop() || item.name;
-    if (item.profit < config.minProfitPerItem) continue;
-    if (item.profitPerDay < config.minProfitPerDay) continue;
-    const last = state[id] ? Date.parse(state[id]) : 0;
-    if (now - last < cooldownMs) continue;
-    fresh.push({ id, item });
-    if (fresh.length >= config.maxAlertsPerRun) break;
-  }
+    const cost = Number(item.cost) || 0;
+    const margin = cost > 0 ? (item.profit / cost) * 100 : 0;
+    return { id, item, margin };
+  });
 
-  if (!fresh.length) {
-    console.log("No new flips above the alert limits.");
+  const isFresh = ({ id }) => {
+    const last = state[id] ? Date.parse(state[id]) : 0;
+    return now - last >= cooldownMs;
+  };
+
+  const perGroup = Math.max(1, Math.min(3, Number(config.panelsPerGroup) || 3));
+
+  // Group 1: flips that pass both profit limits, best estimated profit per day first.
+  const profitPicks = entries
+    .filter((e) => e.item.profit >= config.minProfitPerItem && e.item.profitPerDay >= config.minProfitPerDay && isFresh(e))
+    .sort((a, b) => b.item.profitPerDay - a.item.profitPerDay)
+    .slice(0, perGroup);
+
+  // Group 2: best percentage margin (profit / cost). Do not repeat an item from group 1.
+  const taken = new Set(profitPicks.map((e) => e.id));
+  const marginPicks = entries
+    .filter((e) => e.item.profit > 0 && e.margin > 0 && !taken.has(e.id) && isFresh(e))
+    .sort((a, b) => b.margin - a.margin)
+    .slice(0, perGroup);
+
+  const describe = (e) => {
+    const item = e.item;
+    const per = item.sellAs && item.sellAs !== "single" ? ` per ${item.sellAs}` : " each";
+    return (
+      `Buy orders **${compact(item.cost)}**${per} → sell at **${compact(item.sellPrice)}**${per}\n` +
+      `Profit **${compact(item.profit)}**${per} · margin **${e.margin.toFixed(1)}%**\n` +
+      `Est. **${compact(item.profitPerDay)}/day** · [item page](${item.url})`
+    );
+  };
+
+  const embeds = [
+    ...profitPicks.map((e, i) => ({
+      title: `Best profit #${i + 1}`,
+      description: describe(e),
+      color: 0xf5a524,
+    })),
+    ...marginPicks.map((e, i) => ({
+      title: `Best margin #${i + 1}`,
+      description: describe(e),
+      color: 0x5ddb9a,
+    })),
+  ];
+
+  if (!embeds.length) {
+    console.log("No flips to alert this run.");
   } else {
-    const lines = fresh.map(({ item }) => {
-      const sell = item.sellAs && item.sellAs !== "single" ? ` per ${item.sellAs}` : "";
-      return (
-        `**${item.name}**\n` +
-        `Buy orders at **${compact(item.cost)}**${sell} → sell at **${compact(item.sellPrice)}**${sell}\n` +
-        `Profit **${compact(item.profit)}**${sell} · est. **${compact(item.profitPerDay)}/day** · [item page](${item.url})`
-      );
-    });
     const body = {
       username: "Donut Flips",
-      content: `Best flips right now (${fresh.length}):`,
-      embeds: lines.map((description) => ({
-        description,
-        color: 0xf5a524,
-      })),
+      content: `Best flips right now · ${profitPicks.length} profit · ${marginPicks.length} margin`,
+      embeds,
     };
     const res = await fetch(webhook, {
       method: "POST",
@@ -124,8 +151,8 @@ async function sendAlerts(flips) {
     if (!res.ok) {
       console.error(`Discord webhook failed: ${res.status} ${await res.text()}`);
     } else {
-      for (const { id } of fresh) state[id] = new Date(now).toISOString();
-      console.log(`Posted ${fresh.length} Discord alert(s).`);
+      for (const e of [...profitPicks, ...marginPicks]) state[e.id] = new Date(now).toISOString();
+      console.log(`Posted ${profitPicks.length} profit panel(s) and ${marginPicks.length} margin panel(s).`);
     }
   }
 
