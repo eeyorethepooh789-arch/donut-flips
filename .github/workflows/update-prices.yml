@@ -51,6 +51,9 @@ jobs:
         run: |
           git config user.name "donut-flips-bot"
           git config user.email "actions@users.noreply.github.com"
+          # Re-runs check out an old commit. Move to the newest main first so a push cannot be rejected.
+          git fetch origin main
+          git reset --mixed origin/main
           git add -A -- data.json
           if [ -f data/alert-state.json ]; then git add -- data/alert-state.json; fi
           if git diff --cached --quiet; then
