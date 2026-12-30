@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T04:26:30.483Z",
+  "updatedAt": "2026-12-30T04:28:11.891Z",
   "pricesFrom": "2026-12-30T04:16:44.131Z",
   "source": "https://donut.auction",
   "totals": {
-    "volumePerDay": 2634420033997,
+    "volumePerDay": 2633872545343,
     "listings": 110586,
     "items": 2722
   },
@@ -396,8 +396,8 @@
       },
       "bestOrder": {
         "price": 589000000,
-        "orders": 1493,
-        "unitsWanted": 22956270269
+        "orders": 1494,
+        "unitsWanted": 21957274874
       },
       "listings": 225,
       "change24hPercent": 3.62,
@@ -435,8 +435,8 @@
       },
       "bestOrder": {
         "price": 152000000,
-        "orders": 337,
-        "unitsWanted": 1702435866
+        "orders": 338,
+        "unitsWanted": 1702436996
       },
       "listings": 116,
       "change24hPercent": -1.84,
@@ -454,8 +454,8 @@
       },
       "bestOrder": {
         "price": 165000000,
-        "orders": 414,
-        "unitsWanted": 291745
+        "orders": 410,
+        "unitsWanted": 292086
       },
       "listings": 158,
       "change24hPercent": 0.29,
@@ -478,8 +478,8 @@
       },
       "bestOrder": {
         "price": 6500000,
-        "orders": 557,
-        "unitsWanted": 1001408112
+        "orders": 566,
+        "unitsWanted": 1001401873
       },
       "listings": 422,
       "change24hPercent": 2.86,
@@ -502,9 +502,9 @@
         "cheapest": 5400000000
       },
       "bestOrder": {
-        "price": 16800000,
-        "orders": 700,
-        "unitsWanted": 2990807466
+        "price": 16700000,
+        "orders": 694,
+        "unitsWanted": 2990807394
       },
       "listings": 737,
       "change24hPercent": -2.76,
@@ -526,9 +526,9 @@
         "listings": 16
       },
       "bestOrder": {
-        "price": 8400000,
-        "orders": 499,
-        "unitsWanted": 3313537558
+        "price": 8500000,
+        "orders": 495,
+        "unitsWanted": 3312437627
       },
       "listings": 325,
       "change24hPercent": 1.11,
@@ -546,9 +546,9 @@
         "cheapest": 27800
       },
       "bestOrder": {
-        "price": 17000,
-        "orders": 732,
-        "unitsWanted": 4935590
+        "price": 17400,
+        "orders": 739,
+        "unitsWanted": 4923041
       },
       "listings": 2787,
       "change24hPercent": 5.99,
@@ -576,9 +576,9 @@
         "listings": 61
       },
       "bestOrder": {
-        "price": 2200000,
-        "orders": 239,
-        "unitsWanted": 10511047
+        "price": 2300000,
+        "orders": 237,
+        "unitsWanted": 10510021
       },
       "listings": 1106,
       "change24hPercent": -7.14,
@@ -603,8 +603,8 @@
       },
       "bestOrder": {
         "price": 5100,
-        "orders": 309,
-        "unitsWanted": 9583477
+        "orders": 310,
+        "unitsWanted": 9678182
       },
       "listings": 1049,
       "change24hPercent": -12.45,
@@ -634,7 +634,7 @@
       "bestOrder": {
         "price": 1200000,
         "orders": 117,
-        "unitsWanted": 375478
+        "unitsWanted": 375061
       },
       "listings": 318,
       "change24hPercent": -12.5,
@@ -657,8 +657,8 @@
       },
       "bestOrder": {
         "price": 585000000,
-        "orders": 863,
-        "unitsWanted": 6608334535
+        "orders": 865,
+        "unitsWanted": 5608334937
       },
       "listings": 10,
       "change24hPercent": 1.61,
@@ -681,9 +681,9 @@
         "listings": 69
       },
       "bestOrder": {
-        "price": 1300000,
-        "orders": 144,
-        "unitsWanted": 1490654
+        "price": 1400000,
+        "orders": 139,
+        "unitsWanted": 1491442
       },
       "listings": 272,
       "change24hPercent": -22.22,
@@ -708,7 +708,7 @@
       "bestOrder": {
         "price": 9300,
         "orders": 163,
-        "unitsWanted": 3066881
+        "unitsWanted": 3064385
       },
       "listings": 1507,
       "change24hPercent": -5.04,
@@ -736,9 +736,9 @@
         "listings": 237
       },
       "bestOrder": {
-        "price": 87500,
-        "orders": 141,
-        "unitsWanted": 640334
+        "price": 87800,
+        "orders": 142,
+        "unitsWanted": 654623
       },
       "listings": 1026,
       "change24hPercent": -4.63,
@@ -761,8 +761,8 @@
       },
       "bestOrder": {
         "price": 351000,
-        "orders": 39,
-        "unitsWanted": 19257
+        "orders": 37,
+        "unitsWanted": 19169
       },
       "listings": 391,
       "change24hPercent": -34.38,
@@ -790,9 +790,9 @@
         "listings": 494
       },
       "bestOrder": {
-        "price": 87000,
-        "orders": 228,
-        "unitsWanted": 206753071
+        "price": 89500,
+        "orders": 225,
+        "unitsWanted": 206652826
       },
       "listings": 975,
       "change24hPercent": 0,
@@ -816,8 +816,8 @@
       },
       "bestOrder": {
         "price": 3000,
-        "orders": 79,
-        "unitsWanted": 2820998
+        "orders": 77,
+        "unitsWanted": 2845679
       },
       "listings": 302,
       "change24hPercent": -49.75,
@@ -836,7 +836,7 @@
       },
       "bestOrder": {
         "price": 9800000,
-        "orders": 54,
+        "orders": 53,
         "unitsWanted": 3935
       },
       "listings": 539,
@@ -859,9 +859,9 @@
         "listings": 405
       },
       "bestOrder": {
-        "price": 553000,
-        "orders": 44,
-        "unitsWanted": 6468
+        "price": 560000,
+        "orders": 45,
+        "unitsWanted": 6517
       },
       "listings": 405,
       "change24hPercent": 15.61,
@@ -884,8 +884,8 @@
       },
       "bestOrder": {
         "price": 9900000,
-        "orders": 25,
-        "unitsWanted": 1694
+        "orders": 27,
+        "unitsWanted": 1799
       },
       "listings": 257,
       "change24hPercent": -6.09,
@@ -924,7 +924,7 @@
       "bestOrder": {
         "price": 10000000,
         "orders": 14,
-        "unitsWanted": 570
+        "unitsWanted": 567
       },
       "listings": 146,
       "change24hPercent": -11.02,
@@ -942,9 +942,9 @@
         "cheapest": 327000
       },
       "bestOrder": {
-        "price": 304000,
-        "orders": 29,
-        "unitsWanted": 10192
+        "price": 302000,
+        "orders": 30,
+        "unitsWanted": 10195
       },
       "listings": 350,
       "change24hPercent": -46.01,
@@ -1013,7 +1013,7 @@
       "bestOrder": {
         "price": 300000,
         "orders": 61,
-        "unitsWanted": 16633
+        "unitsWanted": 16609
       },
       "listings": 572,
       "change24hPercent": -36,
@@ -1050,8 +1050,8 @@
       },
       "bestOrder": {
         "price": 11700000,
-        "orders": 9,
-        "unitsWanted": 222
+        "orders": 8,
+        "unitsWanted": 218
       },
       "listings": 58,
       "change24hPercent": -32.24,
@@ -1068,9 +1068,9 @@
         "listings": 248
       },
       "bestOrder": {
-        "price": 9300000,
-        "orders": 33,
-        "unitsWanted": 1297
+        "price": 9400000,
+        "orders": 34,
+        "unitsWanted": 1298
       },
       "listings": 248,
       "change24hPercent": 2.39,
@@ -1088,8 +1088,8 @@
       },
       "bestOrder": {
         "price": 540000000,
-        "orders": 9,
-        "unitsWanted": 10012
+        "orders": 10,
+        "unitsWanted": 20012
       },
       "listings": 6,
       "change24hPercent": 0,
@@ -1107,9 +1107,9 @@
         "cheapest": 16700000
       },
       "bestOrder": {
-        "price": 9600000,
+        "price": 10200000,
         "orders": 11,
-        "unitsWanted": 701
+        "unitsWanted": 700
       },
       "listings": 10,
       "change24hPercent": -8.24,
@@ -1126,7 +1126,7 @@
         "listings": 248
       },
       "bestOrder": {
-        "price": 10600000,
+        "price": 10800000,
         "orders": 28,
         "unitsWanted": 1736
       },
@@ -1147,8 +1147,8 @@
       },
       "bestOrder": {
         "price": 187000,
-        "orders": 18,
-        "unitsWanted": 9364
+        "orders": 16,
+        "unitsWanted": 9325
       },
       "listings": 458,
       "change24hPercent": -64.45,
@@ -1166,9 +1166,9 @@
         "cheapest": 575000
       },
       "bestOrder": {
-        "price": 257000,
-        "orders": 12,
-        "unitsWanted": 1186
+        "price": 280000,
+        "orders": 13,
+        "unitsWanted": 1199
       },
       "listings": 83,
       "change24hPercent": -48.45,
@@ -1190,9 +1190,9 @@
         "listings": 221
       },
       "bestOrder": {
-        "price": 6700000,
-        "orders": 145,
-        "unitsWanted": 7414304
+        "price": 6600000,
+        "orders": 147,
+        "unitsWanted": 7414505
       },
       "listings": 221,
       "change24hPercent": 0,
@@ -1215,9 +1215,9 @@
         "listings": 747
       },
       "bestOrder": {
-        "price": 17500,
-        "orders": 120,
-        "unitsWanted": 1383116
+        "price": 18100,
+        "orders": 123,
+        "unitsWanted": 1390376
       },
       "listings": 1477,
       "change24hPercent": -11.11,
@@ -1240,9 +1240,9 @@
         "cheapest": 18000000
       },
       "bestOrder": {
-        "price": 16500000,
-        "orders": 16,
-        "unitsWanted": 139
+        "price": 16600000,
+        "orders": 17,
+        "unitsWanted": 141
       },
       "listings": 32,
       "change24hPercent": -9.18,
@@ -1266,9 +1266,9 @@
         "cheapest": 9200000
       },
       "bestOrder": {
-        "price": 118000,
-        "orders": 44,
-        "unitsWanted": 52238
+        "price": 120000,
+        "orders": 45,
+        "unitsWanted": 49480
       },
       "listings": 315,
       "change24hPercent": 18.65,
@@ -1309,9 +1309,9 @@
         "listings": 54
       },
       "bestOrder": {
-        "price": 1000000,
-        "orders": 54,
-        "unitsWanted": 89989
+        "price": 1100000,
+        "orders": 55,
+        "unitsWanted": 84022
       },
       "listings": 348,
       "change24hPercent": 30,
@@ -1333,9 +1333,9 @@
         "listings": 7
       },
       "bestOrder": {
-        "price": 6300000,
-        "orders": 60,
-        "unitsWanted": 305790
+        "price": 6100000,
+        "orders": 57,
+        "unitsWanted": 305791
       },
       "listings": 234,
       "change24hPercent": -6.94,
@@ -1352,9 +1352,9 @@
         "listings": 168
       },
       "bestOrder": {
-        "price": 5900000,
-        "orders": 28,
-        "unitsWanted": 1572
+        "price": 6000000,
+        "orders": 27,
+        "unitsWanted": 1512
       },
       "listings": 168,
       "change24hPercent": 8.62,
@@ -1372,8 +1372,8 @@
       },
       "bestOrder": {
         "price": 1500000,
-        "orders": 30,
-        "unitsWanted": 2276
+        "orders": 29,
+        "unitsWanted": 2266
       },
       "listings": 207,
       "change24hPercent": -11.76,
@@ -1402,14 +1402,14 @@
         "cheapest": 45900
       },
       "bestOrder": {
-        "price": 225,
-        "orders": 56,
-        "unitsWanted": 18904146
+        "price": 550,
+        "orders": 59,
+        "unitsWanted": 18875446
       },
       "listings": 1079,
       "change24hPercent": -31.93,
       "salesPerDay": 153782,
-      "volumePerDay": 4685788699,
+      "volumePerDay": 4771903627,
       "box": {
         "price": 1300000,
         "size": 1728,
@@ -1447,8 +1447,8 @@
       },
       "bestOrder": {
         "price": 12500,
-        "orders": 219,
-        "unitsWanted": 1388582
+        "orders": 217,
+        "unitsWanted": 759487
       },
       "listings": 419,
       "change24hPercent": -56.17,
@@ -1473,7 +1473,7 @@
       "bestOrder": {
         "price": 631000,
         "orders": 46,
-        "unitsWanted": 1011347
+        "unitsWanted": 1011345
       },
       "listings": 169,
       "change24hPercent": -3.18,
@@ -1497,9 +1497,9 @@
         "cheapest": 331000
       },
       "bestOrder": {
-        "price": 5000,
-        "orders": 88,
-        "unitsWanted": 1164183
+        "price": 4900,
+        "orders": 87,
+        "unitsWanted": 1153167
       },
       "listings": 561,
       "change24hPercent": -25.57,
@@ -1522,9 +1522,9 @@
         "cheapest": 242000
       },
       "bestOrder": {
-        "price": 150000,
-        "orders": 19,
-        "unitsWanted": 14704
+        "price": 107000,
+        "orders": 14,
+        "unitsWanted": 14330
       },
       "listings": 121,
       "change24hPercent": -29.02,
