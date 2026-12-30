@@ -1,5 +1,4 @@
 .freebuff/
-data/alert-state.json
 node_modules/
 .deploy/
 
