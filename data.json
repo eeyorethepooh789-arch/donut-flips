@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T04:19:48.555Z",
+  "updatedAt": "2026-12-30T04:22:47.974Z",
   "pricesFrom": "2026-12-30T04:16:44.131Z",
   "source": "https://donut.auction",
   "totals": {
-    "volumePerDay": 2634796880642,
+    "volumePerDay": 2636487338706,
     "listings": 111774,
     "items": 2725
   },
@@ -395,14 +395,14 @@
         "listings": 226
       },
       "bestOrder": {
-        "price": 590000000,
-        "orders": 1507,
-        "unitsWanted": 22957405593
+        "price": 589000000,
+        "orders": 1504,
+        "unitsWanted": 22957269577
       },
       "listings": 226,
       "change24hPercent": 4.12,
       "salesPerDay": 1858,
-      "volumePerDay": 1130882243876
+      "volumePerDay": 1130511901214
     },
     {
       "id": "d355387f-dfdc-4029-80f0-eb4de3412f8e",
@@ -416,8 +416,8 @@
       },
       "listings": 854,
       "change24hPercent": -0.89,
-      "salesPerDay": 7782,
-      "volumePerDay": 173736874928
+      "salesPerDay": 7784,
+      "volumePerDay": 173779481832
     },
     {
       "id": "759ec2f1-84e5-44ff-8a9b-0d9120ba3d2c",
@@ -435,13 +435,13 @@
       },
       "bestOrder": {
         "price": 152000000,
-        "orders": 337,
-        "unitsWanted": 1703435914
+        "orders": 334,
+        "unitsWanted": 1702435844
       },
       "listings": 115,
       "change24hPercent": -1.84,
-      "salesPerDay": 987.57,
-      "volumePerDay": 157956758635
+      "salesPerDay": 986.16,
+      "volumePerDay": 157731317862
     },
     {
       "id": "4354119e-f9ce-4e9d-bd75-662309528de0",
@@ -454,13 +454,13 @@
       },
       "bestOrder": {
         "price": 165000000,
-        "orders": 414,
-        "unitsWanted": 291954
+        "orders": 415,
+        "unitsWanted": 292632
       },
       "listings": 166,
       "change24hPercent": -0.29,
-      "salesPerDay": 731.72,
-      "volumePerDay": 123661270709
+      "salesPerDay": 732.04,
+      "volumePerDay": 123715052161
     },
     {
       "id": "c5e2b819-5679-408f-ac72-93dc0de5e048",
@@ -477,14 +477,14 @@
         "listings": 6
       },
       "bestOrder": {
-        "price": 6700000,
+        "price": 6500000,
         "orders": 547,
-        "unitsWanted": 1001406992
+        "unitsWanted": 1001399524
       },
       "listings": 457,
       "change24hPercent": 1.43,
-      "salesPerDay": 4923,
-      "volumePerDay": 97980470949
+      "salesPerDay": 4919,
+      "volumePerDay": 97863964232
     },
     {
       "id": "e5bce2cd-c5d1-42c2-9f3a-86f298c6ecff",
@@ -503,13 +503,13 @@
       },
       "bestOrder": {
         "price": 16800000,
-        "orders": 695,
-        "unitsWanted": 2990808193
+        "orders": 697,
+        "unitsWanted": 2990808579
       },
       "listings": 707,
       "change24hPercent": -1.66,
-      "salesPerDay": 3685,
-      "volumePerDay": 72073843238
+      "salesPerDay": 3688,
+      "volumePerDay": 72116499894
     },
     {
       "id": "28f4fedc-433f-44c7-848d-c616d5a159c2",
@@ -526,14 +526,14 @@
         "listings": 16
       },
       "bestOrder": {
-        "price": 8300000,
-        "orders": 526,
-        "unitsWanted": 3313531659
+        "price": 8400000,
+        "orders": 528,
+        "unitsWanted": 3313533179
       },
       "listings": 392,
       "change24hPercent": -1.11,
-      "salesPerDay": 2397,
-      "volumePerDay": 62199226141
+      "salesPerDay": 2416,
+      "volumePerDay": 62301554184
     },
     {
       "id": "d8bdc384-0c66-47c4-bcdf-1447f818c306",
@@ -546,14 +546,14 @@
         "cheapest": 27900
       },
       "bestOrder": {
-        "price": 17100,
-        "orders": 726,
-        "unitsWanted": 4921435
+        "price": 17500,
+        "orders": 723,
+        "unitsWanted": 4904945
       },
       "listings": 2705,
       "change24hPercent": 6.74,
-      "salesPerDay": 2006488,
-      "volumePerDay": 55981017039,
+      "salesPerDay": 1999532,
+      "volumePerDay": 55786943277,
       "box": {
         "price": 1000000,
         "size": 27,
@@ -576,14 +576,14 @@
         "listings": 61
       },
       "bestOrder": {
-        "price": 2200000,
-        "orders": 238,
-        "unitsWanted": 10510991
+        "price": 2300000,
+        "orders": 236,
+        "unitsWanted": 10510410
       },
       "listings": 1126,
       "change24hPercent": -14.29,
-      "salesPerDay": 3613,
-      "volumePerDay": 48845562311
+      "salesPerDay": 3612,
+      "volumePerDay": 48786476474
     },
     {
       "id": "dcfb3245-d126-43df-b62d-6fb7df8515f5",
@@ -602,14 +602,14 @@
         "cheapest": 349000
       },
       "bestOrder": {
-        "price": 4800,
-        "orders": 304,
-        "unitsWanted": 9591632
+        "price": 5000,
+        "orders": 311,
+        "unitsWanted": 9575589
       },
       "listings": 1044,
       "change24hPercent": -14.25,
-      "salesPerDay": 181007,
-      "volumePerDay": 40188911964,
+      "salesPerDay": 181079,
+      "volumePerDay": 40079424014,
       "box": {
         "price": 9300000,
         "size": 1728,
@@ -632,14 +632,14 @@
         "listings": 90
       },
       "bestOrder": {
-        "price": 1300000,
-        "orders": 120,
-        "unitsWanted": 375602
+        "price": 1200000,
+        "orders": 116,
+        "unitsWanted": 374963
       },
       "listings": 304,
       "change24hPercent": -18.75,
       "salesPerDay": 2255,
-      "volumePerDay": 33456308533,
+      "volumePerDay": 33540625931,
       "box": {
         "price": 2700000000,
         "size": 1728,
@@ -658,12 +658,12 @@
       "bestOrder": {
         "price": 585000000,
         "orders": 861,
-        "unitsWanted": 4608334635
+        "unitsWanted": 5608334612
       },
       "listings": 10,
       "change24hPercent": 1.61,
-      "salesPerDay": 41.28,
-      "volumePerDay": 25570921840
+      "salesPerDay": 41.22,
+      "volumePerDay": 25534426230
     },
     {
       "id": "e58775d1-ff00-420a-8c3c-6b8ca36c67cc",
@@ -682,13 +682,13 @@
       },
       "bestOrder": {
         "price": 1300000,
-        "orders": 138,
-        "unitsWanted": 1490187
+        "orders": 142,
+        "unitsWanted": 1490168
       },
       "listings": 236,
       "change24hPercent": -16.67,
-      "salesPerDay": 4829,
-      "volumePerDay": 24865953241
+      "salesPerDay": 4734,
+      "volumePerDay": 24680903417
     },
     {
       "id": "43a96e6f-ebd5-4fe8-8768-b46272d1d91d",
@@ -706,14 +706,14 @@
         "listings": 1020
       },
       "bestOrder": {
-        "price": 9200,
-        "orders": 159,
-        "unitsWanted": 3043328
+        "price": 10000,
+        "orders": 166,
+        "unitsWanted": 3072780
       },
       "listings": 1551,
       "change24hPercent": -5.04,
-      "salesPerDay": 138678,
-      "volumePerDay": 24128485089,
+      "salesPerDay": 138503,
+      "volumePerDay": 23981035017,
       "box": {
         "price": 17300000,
         "size": 1728,
@@ -735,14 +735,14 @@
         "listings": 252
       },
       "bestOrder": {
-        "price": 87400,
-        "orders": 142,
-        "unitsWanted": 528850
+        "price": 87500,
+        "orders": 145,
+        "unitsWanted": 539396
       },
       "listings": 1019,
       "change24hPercent": -0.49,
-      "salesPerDay": 59057,
-      "volumePerDay": 21223006263,
+      "salesPerDay": 58335,
+      "volumePerDay": 21146643751,
       "box": {
         "price": 285000000,
         "size": 1728,
@@ -765,14 +765,14 @@
         "listings": 498
       },
       "bestOrder": {
-        "price": 86200,
-        "orders": 202,
-        "unitsWanted": 206751509
+        "price": 87000,
+        "orders": 229,
+        "unitsWanted": 206754338
       },
       "listings": 997,
       "change24hPercent": 0,
-      "salesPerDay": 20123,
-      "volumePerDay": 17946447234,
+      "salesPerDay": 20483,
+      "volumePerDay": 17984273057,
       "box": {
         "price": 204000000,
         "size": 1728,
@@ -797,12 +797,12 @@
       "bestOrder": {
         "price": 3000,
         "orders": 78,
-        "unitsWanted": 2811674
+        "unitsWanted": 2811076
       },
       "listings": 278,
       "change24hPercent": -49.75,
-      "salesPerDay": 91573,
-      "volumePerDay": 17026383280
+      "salesPerDay": 91855,
+      "volumePerDay": 17092208986
     },
     {
       "id": "f3734250-df6d-4758-8ef3-4e2418a1ecd8",
@@ -816,13 +816,13 @@
       },
       "bestOrder": {
         "price": 351000,
-        "orders": 39,
-        "unitsWanted": 19264
+        "orders": 38,
+        "unitsWanted": 19211
       },
       "listings": 403,
       "change24hPercent": -24.98,
-      "salesPerDay": 46229,
-      "volumePerDay": 16873423720,
+      "salesPerDay": 46301,
+      "volumePerDay": 16899909333,
       "box": {
         "price": 10200000,
         "size": 27,
@@ -839,14 +839,14 @@
         "listings": 546
       },
       "bestOrder": {
-        "price": 10000000,
-        "orders": 55,
-        "unitsWanted": 3941
+        "price": 9800000,
+        "orders": 54,
+        "unitsWanted": 3934
       },
       "listings": 546,
       "change24hPercent": -6.31,
-      "salesPerDay": 1526,
-      "volumePerDay": 15869087004,
+      "salesPerDay": 1524,
+      "volumePerDay": 15853523526,
       "box": {
         "price": 357000000,
         "size": 27,
@@ -864,14 +864,14 @@
         "cheapest": 793000
       },
       "bestOrder": {
-        "price": 526000,
-        "orders": 46,
-        "unitsWanted": 7391
+        "price": 529000,
+        "orders": 44,
+        "unitsWanted": 6472
       },
       "listings": 393,
       "change24hPercent": 13.42,
-      "salesPerDay": 23564,
-      "volumePerDay": 11970294593,
+      "salesPerDay": 23388,
+      "volumePerDay": 11881135880,
       "box": {
         "price": 17800000,
         "size": 27,
@@ -888,14 +888,14 @@
         "listings": 257
       },
       "bestOrder": {
-        "price": 10100000,
-        "orders": 26,
-        "unitsWanted": 1795
+        "price": 9800000,
+        "orders": 23,
+        "unitsWanted": 1781
       },
       "listings": 257,
       "change24hPercent": -6.09,
-      "salesPerDay": 1074,
-      "volumePerDay": 11601552772
+      "salesPerDay": 1073,
+      "volumePerDay": 11588673621
     },
     {
       "id": "26e06fb2-5d5f-435a-a70a-be6bbd786229",
@@ -908,14 +908,14 @@
         "cheapest": 101000000
       },
       "bestOrder": {
-        "price": 10800000,
+        "price": 10600000,
         "orders": 19,
-        "unitsWanted": 211
+        "unitsWanted": 206
       },
       "listings": 12,
       "change24hPercent": -5.04,
-      "salesPerDay": 795.97,
-      "volumePerDay": 10347593766
+      "salesPerDay": 793.5,
+      "volumePerDay": 10315538459
     },
     {
       "id": "f983bf81-b0fa-4933-82af-9a196c919773",
@@ -929,13 +929,13 @@
       },
       "bestOrder": {
         "price": 304000,
-        "orders": 30,
-        "unitsWanted": 10274
+        "orders": 29,
+        "unitsWanted": 10202
       },
       "listings": 293,
       "change24hPercent": -43.79,
-      "salesPerDay": 28889,
-      "volumePerDay": 9908910828,
+      "salesPerDay": 28981,
+      "volumePerDay": 9940493785,
       "box": {
         "price": 15300000,
         "size": 27,
@@ -953,13 +953,13 @@
       },
       "bestOrder": {
         "price": 10000000,
-        "orders": 14,
-        "unitsWanted": 572
+        "orders": 13,
+        "unitsWanted": 568
       },
       "listings": 147,
       "change24hPercent": -11.02,
-      "salesPerDay": 926.85,
-      "volumePerDay": 9731922488
+      "salesPerDay": 927.57,
+      "volumePerDay": 9739493294
     },
     {
       "id": "c3bb54c9-b312-404a-93e9-18444c428384",
@@ -971,14 +971,14 @@
         "listings": 60
       },
       "bestOrder": {
-        "price": 8000000,
-        "orders": 11,
-        "unitsWanted": 363
+        "price": 8100000,
+        "orders": 10,
+        "unitsWanted": 360
       },
       "listings": 60,
       "change24hPercent": -2.75,
-      "salesPerDay": 870.9,
-      "volumePerDay": 9231587359,
+      "salesPerDay": 870,
+      "volumePerDay": 9222022568,
       "box": {
         "price": 484000000,
         "size": 27,
@@ -997,13 +997,13 @@
       },
       "bestOrder": {
         "price": 303000,
-        "orders": 64,
-        "unitsWanted": 16703
+        "orders": 62,
+        "unitsWanted": 16673
       },
       "listings": 566,
       "change24hPercent": -36,
-      "salesPerDay": 26660,
-      "volumePerDay": 8877901603,
+      "salesPerDay": 26748,
+      "volumePerDay": 8907217774,
       "box": {
         "price": 9800000,
         "size": 27,
@@ -1026,8 +1026,8 @@
       },
       "listings": 4,
       "change24hPercent": -25,
-      "salesPerDay": 1.71,
-      "volumePerDay": 8698810783
+      "salesPerDay": 1.7,
+      "volumePerDay": 8686395572
     },
     {
       "id": "6ebd1b8b-10a9-463f-879b-92c7df51f3f8",
@@ -1041,8 +1041,8 @@
       },
       "listings": 39,
       "change24hPercent": 178.69,
-      "salesPerDay": 424.18,
-      "volumePerDay": 8535748039
+      "salesPerDay": 424.03,
+      "volumePerDay": 8590679556
     },
     {
       "id": "75bed7fd-1d96-4b75-b3d8-0dd2820bb8b9",
@@ -1054,14 +1054,14 @@
         "listings": 58
       },
       "bestOrder": {
-        "price": 12000000,
-        "orders": 7,
-        "unitsWanted": 217
+        "price": 11500000,
+        "orders": 10,
+        "unitsWanted": 225
       },
       "listings": 58,
       "change24hPercent": -32.24,
-      "salesPerDay": 680.55,
-      "volumePerDay": 8438869849
+      "salesPerDay": 680.26,
+      "volumePerDay": 8435273579
     },
     {
       "id": "b27d4b73-136a-4b8f-a2cb-8c04c4d5459e",
@@ -1075,12 +1075,12 @@
       "bestOrder": {
         "price": 9300000,
         "orders": 33,
-        "unitsWanted": 1298
+        "unitsWanted": 1297
       },
       "listings": 248,
       "change24hPercent": 3.35,
-      "salesPerDay": 777.43,
-      "volumePerDay": 8396296846
+      "salesPerDay": 777.35,
+      "volumePerDay": 8395350224
     },
     {
       "id": "41afb673-bf36-46ee-aa2d-9a3d066a31b9",
@@ -1098,8 +1098,8 @@
       },
       "listings": 6,
       "change24hPercent": 0,
-      "salesPerDay": 12.96,
-      "volumePerDay": 7949348537
+      "salesPerDay": 12.94,
+      "volumePerDay": 7938002981
     },
     {
       "id": "db0be0cf-8fac-41c9-8aa7-06b6f804e008",
@@ -1112,14 +1112,14 @@
         "cheapest": 16700000
       },
       "bestOrder": {
-        "price": 11200000,
+        "price": 9300000,
         "orders": 9,
-        "unitsWanted": 698
+        "unitsWanted": 694
       },
       "listings": 10,
       "change24hPercent": -5.88,
-      "salesPerDay": 609.49,
-      "volumePerDay": 7786295571
+      "salesPerDay": 603.31,
+      "volumePerDay": 7707347353
     },
     {
       "id": "b52d6ece-eb5b-413f-a06c-5389c88ae6d2",
@@ -1132,14 +1132,14 @@
         "cheapest": 11800000
       },
       "bestOrder": {
-        "price": 10800000,
+        "price": 10400000,
         "orders": 27,
-        "unitsWanted": 1732
+        "unitsWanted": 1733
       },
       "listings": 250,
       "change24hPercent": -10.69,
-      "salesPerDay": 662.82,
-      "volumePerDay": 7572664445
+      "salesPerDay": 662.55,
+      "volumePerDay": 7569640196
     },
     {
       "id": "71d58613-6d3f-4cfc-8fc7-ea92725f5cd6",
@@ -1153,37 +1153,18 @@
       },
       "bestOrder": {
         "price": 257000,
-        "orders": 14,
-        "unitsWanted": 1380
+        "orders": 12,
+        "unitsWanted": 1195
       },
       "listings": 81,
       "change24hPercent": -48.45,
-      "salesPerDay": 12715,
-      "volumePerDay": 7527509157,
+      "salesPerDay": 12593,
+      "volumePerDay": 7455205530,
       "box": {
         "price": 10200000,
         "size": 27,
         "listings": 1
       }
-    },
-    {
-      "id": "b0394340-f31c-47ea-b113-5561a286ccce",
-      "name": "Mace",
-      "url": "https://donut.auction/item/b0394340-f31c-47ea-b113-5561a286ccce",
-      "price": 7000000,
-      "single": {
-        "price": 7000000,
-        "listings": 223
-      },
-      "bestOrder": {
-        "price": 6700000,
-        "orders": 148,
-        "unitsWanted": 7415307
-      },
-      "listings": 223,
-      "change24hPercent": 0,
-      "salesPerDay": 1055,
-      "volumePerDay": 7177098817
     },
     {
       "id": "68ecff58-4def-4c05-9d06-df19afbcbdf0",
@@ -1196,14 +1177,78 @@
         "cheapest": 248000
       },
       "bestOrder": {
-        "price": 186000,
-        "orders": 16,
-        "unitsWanted": 9289
+        "price": 187000,
+        "orders": 18,
+        "unitsWanted": 9365
       },
       "listings": 457,
       "change24hPercent": -64.45,
-      "salesPerDay": 28867,
-      "volumePerDay": 7158966996
+      "salesPerDay": 29020,
+      "volumePerDay": 7197051013
+    },
+    {
+      "id": "b0394340-f31c-47ea-b113-5561a286ccce",
+      "name": "Mace",
+      "url": "https://donut.auction/item/b0394340-f31c-47ea-b113-5561a286ccce",
+      "price": 7000000,
+      "single": {
+        "price": 7000000,
+        "listings": 223
+      },
+      "bestOrder": {
+        "price": 6700000,
+        "orders": 144,
+        "unitsWanted": 7414246
+      },
+      "listings": 223,
+      "change24hPercent": 0,
+      "salesPerDay": 1055,
+      "volumePerDay": 7176120928
+    },
+    {
+      "id": "972c41e1-63a6-40c1-8226-9491d58e7875",
+      "name": "Beacon",
+      "url": "https://donut.auction/item/972c41e1-63a6-40c1-8226-9491d58e7875",
+      "price": 232000,
+      "single": {
+        "price": 232000,
+        "listings": 157,
+        "cheapest": 134000
+      },
+      "stack": {
+        "price": 9100000,
+        "size": 64,
+        "listings": 119
+      },
+      "bestOrder": {
+        "price": 118000,
+        "orders": 44,
+        "unitsWanted": 52245
+      },
+      "listings": 316,
+      "change24hPercent": 20.21,
+      "salesPerDay": 3508,
+      "volumePerDay": 6459352659
+    },
+    {
+      "id": "ff186dbf-50e5-4614-a625-0885c7809ed1",
+      "name": "Netherite Leggings (Blast Protection 4, Mending, Swift Sneak 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/ff186dbf-50e5-4614-a625-0885c7809ed1",
+      "price": 17800000,
+      "single": {
+        "price": 17800000,
+        "listings": 31,
+        "cheapest": 17500000
+      },
+      "bestOrder": {
+        "price": 16500000,
+        "orders": 17,
+        "unitsWanted": 141
+      },
+      "listings": 31,
+      "change24hPercent": -9.18,
+      "salesPerDay": 365.17,
+      "volumePerDay": 6390461997
     },
     {
       "id": "fe7eb1c2-78a5-477d-8ea6-0f550dafc085",
@@ -1222,53 +1267,8 @@
       },
       "listings": 11,
       "change24hPercent": 9.93,
-      "salesPerDay": 436.22,
-      "volumePerDay": 6652394988
-    },
-    {
-      "id": "972c41e1-63a6-40c1-8226-9491d58e7875",
-      "name": "Beacon",
-      "url": "https://donut.auction/item/972c41e1-63a6-40c1-8226-9491d58e7875",
-      "price": 232000,
-      "single": {
-        "price": 232000,
-        "listings": 157,
-        "cheapest": 134000
-      },
-      "stack": {
-        "price": 9100000,
-        "size": 64,
-        "listings": 119
-      },
-      "bestOrder": {
-        "price": 112000,
-        "orders": 43,
-        "unitsWanted": 57354
-      },
-      "listings": 316,
-      "change24hPercent": 20.21,
-      "salesPerDay": 3558,
-      "volumePerDay": 6474619511
-    },
-    {
-      "id": "ff186dbf-50e5-4614-a625-0885c7809ed1",
-      "name": "Netherite Leggings (Blast Protection 4, Mending, Swift Sneak 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/ff186dbf-50e5-4614-a625-0885c7809ed1",
-      "price": 17800000,
-      "single": {
-        "price": 17800000,
-        "listings": 31,
-        "cheapest": 17500000
-      },
-      "bestOrder": {
-        "price": 16300000,
-        "orders": 17,
-        "unitsWanted": 141
-      },
-      "listings": 31,
-      "change24hPercent": -9.18,
-      "salesPerDay": 365.69,
-      "volumePerDay": 6399595698
+      "salesPerDay": 417.26,
+      "volumePerDay": 6363254171
     },
     {
       "id": "65e279ce-4b6b-469c-894a-f3ff11456193",
@@ -1287,14 +1287,14 @@
         "cheapest": 1100000
       },
       "bestOrder": {
-        "price": 17400,
-        "orders": 120,
-        "unitsWanted": 1492328
+        "price": 17500,
+        "orders": 119,
+        "unitsWanted": 1381004
       },
       "listings": 1390,
       "change24hPercent": -11.11,
-      "salesPerDay": 104077,
-      "volumePerDay": 6308834189,
+      "salesPerDay": 104376,
+      "volumePerDay": 6309235046,
       "box": {
         "price": 35700000,
         "size": 1728,
@@ -1316,14 +1316,14 @@
         "listings": 7
       },
       "bestOrder": {
-        "price": 6000000,
-        "orders": 58,
-        "unitsWanted": 305788
+        "price": 6200000,
+        "orders": 56,
+        "unitsWanted": 305782
       },
       "listings": 231,
       "change24hPercent": -4.17,
-      "salesPerDay": 523.98,
-      "volumePerDay": 5913451571
+      "salesPerDay": 524.59,
+      "volumePerDay": 5914413455
     },
     {
       "id": "48c98dcf-3c4b-4065-a83c-e5c1a34ae7a7",
@@ -1340,14 +1340,14 @@
         "listings": 54
       },
       "bestOrder": {
-        "price": 965000,
-        "orders": 53,
-        "unitsWanted": 89997
+        "price": 1000000,
+        "orders": 54,
+        "unitsWanted": 90086
       },
       "listings": 362,
       "change24hPercent": 30,
-      "salesPerDay": 1355,
-      "volumePerDay": 5850615455
+      "salesPerDay": 1353,
+      "volumePerDay": 5842265276
     },
     {
       "id": "199f3218-84ed-48a0-8ed7-a53a8f0cc5f2",
@@ -1361,13 +1361,13 @@
       },
       "bestOrder": {
         "price": 5800000,
-        "orders": 28,
-        "unitsWanted": 1516
+        "orders": 25,
+        "unitsWanted": 1505
       },
       "listings": 165,
       "change24hPercent": 6.9,
-      "salesPerDay": 932.65,
-      "volumePerDay": 5549261359
+      "salesPerDay": 933.02,
+      "volumePerDay": 5551475410
     },
     {
       "id": "b0781750-f4a7-4346-930c-31a8bbf4492e",
@@ -1380,14 +1380,14 @@
         "cheapest": 1500000
       },
       "bestOrder": {
-        "price": 1400000,
-        "orders": 28,
-        "unitsWanted": 2233
+        "price": 1500000,
+        "orders": 31,
+        "unitsWanted": 2282
       },
       "listings": 208,
       "change24hPercent": 0,
-      "salesPerDay": 3506,
-      "volumePerDay": 5259265604,
+      "salesPerDay": 3455,
+      "volumePerDay": 5183222936,
       "box": {
         "price": 51000000,
         "size": 27,
@@ -1411,14 +1411,14 @@
         "cheapest": 49800
       },
       "bestOrder": {
-        "price": 232,
-        "orders": 59,
-        "unitsWanted": 18958139
+        "price": 230,
+        "orders": 57,
+        "unitsWanted": 18940838
       },
       "listings": 1089,
       "change24hPercent": -31.93,
-      "salesPerDay": 153969,
-      "volumePerDay": 4716407729,
+      "salesPerDay": 153641,
+      "volumePerDay": 4694273137,
       "box": {
         "price": 1300000,
         "size": 1728,
@@ -1438,12 +1438,12 @@
       "bestOrder": {
         "price": 11000000,
         "orders": 20,
-        "unitsWanted": 148
+        "unitsWanted": 147
       },
       "listings": 69,
       "change24hPercent": 8.11,
-      "salesPerDay": 366.37,
-      "volumePerDay": 4323206620
+      "salesPerDay": 365.85,
+      "volumePerDay": 4317036406
     },
     {
       "id": "62cc41a2-8486-4a07-91aa-e0aaf57efab0",
@@ -1456,14 +1456,14 @@
         "cheapest": 274000
       },
       "bestOrder": {
-        "price": 213000,
-        "orders": 23,
-        "unitsWanted": 15002
+        "price": 150000,
+        "orders": 22,
+        "unitsWanted": 14996
       },
       "listings": 133,
       "change24hPercent": -26.42,
-      "salesPerDay": 15612,
-      "volumePerDay": 4277640374
+      "salesPerDay": 15575,
+      "volumePerDay": 4267607638
     },
     {
       "id": "e672f841-24d9-4012-bc18-79562acb78cb",
@@ -1483,12 +1483,12 @@
       "bestOrder": {
         "price": 631000,
         "orders": 46,
-        "unitsWanted": 1011349
+        "unitsWanted": 1011348
       },
       "listings": 165,
       "change24hPercent": -3.18,
-      "salesPerDay": 1330,
-      "volumePerDay": 3878441542
+      "salesPerDay": 1333,
+      "volumePerDay": 3875767511
     },
     {
       "id": "2d9d4e81-3f1b-4c37-9085-aebbdf8138ec",
@@ -1506,14 +1506,14 @@
         "listings": 322
       },
       "bestOrder": {
-        "price": 4400,
-        "orders": 84,
-        "unitsWanted": 1159873
+        "price": 4900,
+        "orders": 94,
+        "unitsWanted": 1170422
       },
       "listings": 575,
       "change24hPercent": -24.89,
-      "salesPerDay": 26812,
-      "volumePerDay": 3778585327,
+      "salesPerDay": 26669,
+      "volumePerDay": 3808103275,
       "box": {
         "price": 10200000,
         "size": 1728,
@@ -1531,14 +1531,14 @@
         "cheapest": 15200000
       },
       "bestOrder": {
-        "price": 12800000,
+        "price": 13000000,
         "orders": 6,
         "unitsWanted": 71
       },
       "listings": 78,
       "change24hPercent": -17.32,
-      "salesPerDay": 247.66,
-      "volumePerDay": 3764435951
+      "salesPerDay": 247.31,
+      "volumePerDay": 3759063232
     }
   ]
 }
