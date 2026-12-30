@@ -1,0 +1,43 @@
+name: Update prices
+
+on:
+  schedule:
+    # Every 15 minutes. GitHub can delay scheduled runs by a few minutes.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch prices and send alerts
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/collect.mjs
+
+      - name: Commit data if it changed
+        run: |
+          git config user.name "donut-flips-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json data/alert-state.json
+          if git diff --cached --quiet; then
+            echo "No price changes to commit."
+          else
+            git commit -m "Update prices $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

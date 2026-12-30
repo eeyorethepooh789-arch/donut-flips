@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donut Flips — DonutSMP price tracker</title>
+  <meta name="description" content="Live DonutSMP auction and buy order spreads. Find the best flips, check a deal, and watch items.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🍩</span>
+        <div>
+          <h1>Donut Flips</h1>
+          <p class="tag">DonutSMP auction &amp; order spreads</p>
+        </div>
+      </div>
+      <div class="meta">
+        <span id="updated" class="muted">Loading prices…</span>
+        <button id="refresh" class="btn ghost" type="button">Refresh</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="status" class="status" hidden></div>
+
+    <section class="stats" id="stats" aria-label="Market summary"></section>
+
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab active" data-tab="flips" role="tab" aria-selected="true" type="button">Best flips</button>
+      <button class="tab" data-tab="market" role="tab" aria-selected="false" type="button">Market</button>
+      <button class="tab" data-tab="deal" role="tab" aria-selected="false" type="button">Deal check</button>
+      <button class="tab" data-tab="watch" role="tab" aria-selected="false" type="button">Watchlist <span id="watch-count" class="pill">0</span></button>
+    </nav>
+
+    <section id="tab-flips" class="panel" role="tabpanel">
+      <div class="panel-head">
+        <h2>Best flips right now</h2>
+        <p class="muted">Buy with a buy order, then sell in the auction house. The 2% tax is included. Profit per day is an estimate (about 1 in 10 sales goes to you).</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th class="num">Buy (order)</th>
+              <th class="num">Sell (auction)</th>
+              <th class="num">Profit each</th>
+              <th class="num">Est. profit / day</th>
+              <th class="num">Sold / day</th>
+              <th class="num">Save</th>
+            </tr>
+          </thead>
+          <tbody id="flips-body">
+            <tr><td colspan="7" class="empty">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tab-market" class="panel" role="tabpanel" hidden>
+      <div class="panel-head">
+        <h2>Market</h2>
+        <p class="muted">Top 50 items for the chosen sort. Use Deal check to search all items. Prices come from donut.auction.</p>
+      </div>
+      <div class="controls">
+        <label>Sort
+          <select id="market-sort">
+            <option value="volume">Traded most (money / day)</option>
+            <option value="spread">Biggest spread (auction vs order)</option>
+            <option value="change">Biggest 24h change</option>
+            <option value="sales">Most sales / day</option>
+            <option value="price">Highest price</option>
+            <option value="listings">Most listings</option>
+          </select>
+        </label>
+        <label class="grow">Filter
+          <input id="market-filter" type="search" placeholder="Type an item name…" autocomplete="off">
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th class="num">Auction</th>
+              <th class="num">Best order</th>
+              <th class="num">Spread</th>
+              <th class="num">24h</th>
+              <th class="num">Sold / day</th>
+              <th class="num">Volume / day</th>
+              <th class="num">Save</th>
+            </tr>
+          </thead>
+          <tbody id="market-body">
+            <tr><td colspan="8" class="empty">Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tab-deal" class="panel" role="tabpanel" hidden>
+      <div class="panel-head">
+        <h2>Deal check</h2>
+        <p class="muted">Type an item name and, if you want, the price you would pay or get. We compare it with the live auction price and the best buy order.</p>
+      </div>
+      <form id="deal-form" class="controls">
+        <label class="grow">Item
+          <input id="deal-query" type="search" placeholder="e.g. elytra mending, beacon, netherite sword sharpness 5" required autocomplete="off">
+        </label>
+        <label>Price you pay (optional)
+          <input id="deal-price" type="text" inputmode="decimal" placeholder="e.g. 150m or 150000000" autocomplete="off">
+        </label>
+        <button class="btn primary" type="submit">Check</button>
+      </form>
+      <div id="deal-results" class="results"></div>
+    </section>
+
+    <section id="tab-watch" class="panel" role="tabpanel" hidden>
+      <div class="panel-head">
+        <h2>Watchlist</h2>
+        <p class="muted">Saved in this browser only. No account and no personal data. Press Refresh to get new prices.</p>
+      </div>
+      <div class="controls">
+        <button id="watch-refresh" class="btn" type="button">Refresh watchlist</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th class="num">Auction</th>
+              <th class="num">Best order</th>
+              <th class="num">Spread</th>
+              <th class="num">24h</th>
+              <th class="num">Remove</th>
+            </tr>
+          </thead>
+          <tbody id="watch-body">
+            <tr><td colspan="6" class="empty">Your watchlist is empty. Press ☆ on an item to save it.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p class="muted">
+        Fan-made tool. Not official and not approved by DonutSMP. Prices from
+        <a href="https://donut.auction" target="_blank" rel="noopener">donut.auction</a>, updated every few minutes.
+        All money is in-game money. Tax is 2%.
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
