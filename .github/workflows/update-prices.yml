@@ -30,7 +30,7 @@ jobs:
 
       - name: Fetch prices and send alerts
         env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL || secrets.DISCORD_WEBHOOK }}
         run: node scripts/collect.mjs
 
       - name: Prepare Cloudflare deploy folder
