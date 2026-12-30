@@ -2,8 +2,8 @@ name: Update prices
 
 on:
   schedule:
-    # Every 15 minutes. GitHub can delay scheduled runs by a few minutes.
-    - cron: "*/15 * * * *"
+    # Every 30 minutes, at :00 and :30. GitHub can delay scheduled runs by a few minutes.
+    - cron: "0,30 * * * *"
   workflow_dispatch:
 
 permissions:

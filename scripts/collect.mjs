@@ -12,7 +12,7 @@ const STATE_FILE = "data/alert-state.json";
 const DEFAULT_ALERTS = {
   minProfitPerItem: 1000000,
   minProfitPerDay: 10000000,
-  cooldownHours: 6,
+  cooldownMinutes: 30,
   panelsPerGroup: 3,
 };
 
@@ -77,7 +77,8 @@ async function sendAlerts(flips) {
   const config = { ...DEFAULT_ALERTS, ...(await readJson(ALERTS_FILE, {})) };
   const state = await readJson(STATE_FILE, {});
   const now = Date.now();
-  const cooldownMs = config.cooldownHours * 3600 * 1000;
+  const cooldownMinutes = config.cooldownMinutes ?? (Number(config.cooldownHours) || 0) * 60;
+  const cooldownMs = cooldownMinutes * 60 * 1000;
 
   // Remove old state entries.
   for (const [key, stamp] of Object.entries(state)) {

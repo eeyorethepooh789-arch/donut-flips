@@ -1,6 +1,6 @@
 {
   "minProfitPerItem": 1000000,
   "minProfitPerDay": 10000000,
-  "cooldownHours": 0,
+  "cooldownMinutes": 30,
   "panelsPerGroup": 3
 }
