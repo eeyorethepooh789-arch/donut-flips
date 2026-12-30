@@ -123,13 +123,13 @@ async function sendAlerts(flips) {
 
   const embeds = [
     ...profitPicks.map((e, i) => ({
-      title: `Best profit #${i + 1}`,
-      description: describe(e),
+      title: e.item.name,
+      description: `**Best profit #${i + 1}**\n${describe(e)}`,
       color: 0xf5a524,
     })),
     ...marginPicks.map((e, i) => ({
-      title: `Best margin #${i + 1}`,
-      description: describe(e),
+      title: e.item.name,
+      description: `**Best margin #${i + 1}**\n${describe(e)}`,
       color: 0x5ddb9a,
     })),
   ];
