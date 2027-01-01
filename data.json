@@ -1,39 +1,24 @@
 {
-  "updatedAt": "2027-01-01T12:12:10.531Z",
-  "pricesFrom": "2027-01-01T12:01:51.236Z",
+  "updatedAt": "2027-01-01T13:33:00.757Z",
+  "pricesFrom": "2027-01-01T13:22:50.503Z",
   "source": "https://donut.auction",
   "totals": {
-    "volumePerDay": 1689323141905,
-    "listings": 89977,
-    "items": 2723
+    "volumePerDay": 1689610043116,
+    "listings": 95879,
+    "items": 2743
   },
   "flips": [
     {
       "name": "Netherite Boots (Depth Strider 3, Feather Falling 4, Mending, Protection 4, Soul Speed 3, Unbreaking 3)",
       "url": "https://donut.auction/item/b4865b9d-3dfc-413d-9aeb-74aa2bce58d9",
       "sellAs": "single",
-      "sellPrice": 11559493,
-      "cost": 8976000,
-      "profit": 2356836,
-      "unitsPerDay": 55.48,
-      "profitPerDay": 130757577,
-      "listings": 46,
-      "salesPerDay": 554.8,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Sword (Fire Aspect 2, Knockback 2, Looting 3, Mending, Sharpness 5, Sweeping Edge 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/b27d4b73-136a-4b8f-a2cb-8c04c4d5459e",
-      "sellAs": "single",
-      "sellPrice": 11100000,
-      "cost": 9118800,
-      "profit": 1763553,
-      "unitsPerDay": 60.04,
-      "profitPerDay": 105888672,
-      "listings": 125,
-      "salesPerDay": 600.43,
+      "sellPrice": 11580499,
+      "cost": 8970900,
+      "profit": 2382530,
+      "unitsPerDay": 54.15,
+      "profitPerDay": 129008438,
+      "listings": 69,
+      "salesPerDay": 541.48,
       "how": {
         "by": "order"
       }
@@ -43,27 +28,12 @@
       "url": "https://donut.auction/item/0fd31614-a1ed-481b-beb9-7fa587cb516d",
       "sellAs": "single",
       "sellPrice": 11200000,
-      "cost": 9639000,
-      "profit": 1341392,
-      "unitsPerDay": 76.25,
-      "profitPerDay": 102287661,
-      "listings": 173,
-      "salesPerDay": 762.55,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Leggings (Mending, Protection 4, Swift Sneak 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/c3bb54c9-b312-404a-93e9-18444c428384",
-      "sellAs": "single",
-      "sellPrice": 11200000,
-      "cost": 9588000,
-      "profit": 1392392,
-      "unitsPerDay": 71.6,
-      "profitPerDay": 99688460,
-      "listings": 158,
-      "salesPerDay": 715.95,
+      "cost": 9623700,
+      "profit": 1356692,
+      "unitsPerDay": 75.17,
+      "profitPerDay": 101982911,
+      "listings": 179,
+      "salesPerDay": 751.7,
       "how": {
         "by": "order"
       }
@@ -72,13 +42,28 @@
       "name": "Netherite Leggings (Blast Protection 4, Mending, Unbreaking 3)",
       "url": "https://donut.auction/item/75bed7fd-1d96-4b75-b3d8-0dd2820bb8b9",
       "sellAs": "single",
-      "sellPrice": 13800783,
-      "cost": 11220000,
-      "profit": 2310179,
-      "unitsPerDay": 40.81,
-      "profitPerDay": 94268629,
-      "listings": 133,
-      "salesPerDay": 496.07,
+      "sellPrice": 13810664,
+      "cost": 11212714,
+      "profit": 2327152,
+      "unitsPerDay": 40.4,
+      "profitPerDay": 94026844,
+      "listings": 144,
+      "salesPerDay": 479.28,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Netherite Leggings (Mending, Protection 4, Swift Sneak 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/c3bb54c9-b312-404a-93e9-18444c428384",
+      "sellAs": "single",
+      "sellPrice": 11000000,
+      "cost": 9577800,
+      "profit": 1206514,
+      "unitsPerDay": 70.54,
+      "profitPerDay": 85109211,
+      "listings": 176,
+      "salesPerDay": 705.41,
       "how": {
         "by": "order"
       }
@@ -87,87 +72,13 @@
       "name": "Netherite Helmet (Mending, Protection 4, Unbreaking 3)",
       "url": "https://donut.auction/item/26e06fb2-5d5f-435a-a70a-be6bbd786229",
       "sellAs": "single",
-      "sellPrice": 13444027,
-      "cost": 9894000,
-      "profit": 3286419,
-      "unitsPerDay": 24.92,
-      "profitPerDay": 81910188,
-      "listings": 88,
-      "salesPerDay": 284.44,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Chestplate (Mending, Protection 4, Unbreaking 3)",
-      "url": "https://donut.auction/item/ba15df06-11a8-4249-b6be-c31cff25fb3e",
-      "sellAs": "single",
-      "sellPrice": 10700000,
-      "cost": 9690000,
-      "profit": 800196,
-      "unitsPerDay": 100,
-      "profitPerDay": 80019608,
-      "listings": 431,
-      "salesPerDay": 1097,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Diamond Boots (Blast Protection 4, Feather Falling 4, Mending, Unbreaking 3)",
-      "url": "https://donut.auction/item/1e98a3ab-c6d4-4ba5-9841-8e30f761a367",
-      "sellAs": "single",
-      "sellPrice": 1200000,
-      "cost": 496303,
-      "profit": 680168,
-      "unitsPerDay": 81.85,
-      "profitPerDay": 55668856,
-      "listings": 24,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Block of Netherite",
-      "url": "https://donut.auction/item/759ec2f1-84e5-44ff-8a9b-0d9120ba3d2c",
-      "sellAs": "single",
-      "sellPrice": 156000000,
-      "cost": 150960000,
-      "profit": 1981176,
-      "unitsPerDay": 25.67,
-      "profitPerDay": 50863599,
-      "listings": 132,
-      "salesPerDay": 520.34,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Leggings (Blast Protection 4, Mending, Swift Sneak 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/ff186dbf-50e5-4614-a625-0885c7809ed1",
-      "sellAs": "single",
-      "sellPrice": 20078105,
-      "cost": 17034000,
-      "profit": 2650417,
-      "unitsPerDay": 17.52,
-      "profitPerDay": 46439675,
-      "listings": 47,
-      "salesPerDay": 230.56,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Soul Speed 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/fe7eb1c2-78a5-477d-8ea6-0f550dafc085",
-      "sellAs": "single",
-      "sellPrice": 19500000,
-      "cost": 13770000,
-      "profit": 5347647,
-      "unitsPerDay": 8.06,
-      "profitPerDay": 43091792,
-      "listings": 25,
-      "salesPerDay": 207.75,
+      "sellPrice": 13468654,
+      "cost": 9996000,
+      "profit": 3208563,
+      "unitsPerDay": 24.6,
+      "profitPerDay": 78917532,
+      "listings": 99,
+      "salesPerDay": 283.03,
       "how": {
         "by": "order"
       }
@@ -177,42 +88,27 @@
       "url": "https://donut.auction/item/4354119e-f9ce-4e9d-bd75-662309528de0",
       "sellAs": "single",
       "sellPrice": 169000000,
-      "cost": 164220000,
-      "profit": 1466275,
-      "unitsPerDay": 29.37,
-      "profitPerDay": 43071123,
-      "listings": 119,
-      "salesPerDay": 516.94,
+      "cost": 163200000,
+      "profit": 2486275,
+      "unitsPerDay": 29.38,
+      "profitPerDay": 73058949,
+      "listings": 99,
+      "salesPerDay": 523.15,
       "how": {
         "by": "order"
       }
     },
     {
-      "name": "Netherite Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Unbreaking 3)",
-      "url": "https://donut.auction/item/d3032879-6cb5-41bf-8de4-7ceb1fe8e4c1",
+      "name": "Netherite Leggings (Mending, Protection 4, Unbreaking 3)",
+      "url": "https://donut.auction/item/d18bcd0e-f50b-4b2e-8f6f-80fda779056c",
       "sellAs": "single",
-      "sellPrice": 15532338,
-      "cost": 11220000,
-      "profit": 4007783,
-      "unitsPerDay": 9.65,
-      "profitPerDay": 38678957,
-      "listings": 27,
-      "salesPerDay": 195.13,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Spear (Fire Aspect 2, Knockback 2, Looting 3, Lunge 3, Mending, Sharpness 5, Unbreaking 3)",
-      "url": "https://donut.auction/item/85a39d4a-2907-42e6-a943-1d42272140bf",
-      "sellAs": "single",
-      "sellPrice": 10200000,
-      "cost": 7446000,
-      "profit": 2554000,
-      "unitsPerDay": 15.09,
-      "profitPerDay": 38528326,
-      "listings": 87,
-      "salesPerDay": 189.3,
+      "sellPrice": 15300000,
+      "cost": 9531900,
+      "profit": 5468100,
+      "unitsPerDay": 8.28,
+      "profitPerDay": 45254703,
+      "listings": 17,
+      "salesPerDay": 143.69,
       "how": {
         "by": "order"
       }
@@ -221,70 +117,27 @@
       "name": "Diamond Pickaxe (Efficiency 5, Silk Touch)",
       "url": "https://donut.auction/item/871d9533-e77b-4282-8075-e23146303897",
       "sellAs": "single",
-      "sellPrice": 714000,
-      "cost": 328440,
-      "profit": 371560,
+      "sellPrice": 719000,
+      "cost": 341700,
+      "profit": 363202,
       "unitsPerDay": 100,
-      "profitPerDay": 37156000,
-      "listings": 70,
+      "profitPerDay": 36320196,
+      "listings": 60,
       "how": {
         "by": "order"
       }
     },
     {
-      "name": "Netherite Boots (Blast Protection 4, Mending, Unbreaking 3)",
-      "url": "https://donut.auction/item/db0be0cf-8fac-41c9-8aa7-06b6f804e008",
+      "name": "Ancient Debris",
+      "url": "https://donut.auction/item/28f4fedc-433f-44c7-848d-c616d5a159c2",
       "sellAs": "single",
-      "sellPrice": 14410015,
-      "cost": 12138000,
-      "profit": 1989466,
-      "unitsPerDay": 18.65,
-      "profitPerDay": 37095641,
-      "listings": 26,
-      "salesPerDay": 324.73,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Diamond Sword (Fire Aspect 2, Sharpness 5)",
-      "url": "https://donut.auction/item/1028bfad-a05e-4eeb-be58-01fab1fa07ad",
-      "sellAs": "single",
-      "sellPrice": 643231,
-      "cost": 279480,
-      "profit": 351139,
+      "sellPrice": 8500000,
+      "cost": 7971300,
+      "profit": 362033,
       "unitsPerDay": 100,
-      "profitPerDay": 35113871,
-      "listings": 70,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Soul Speed 3, Thorns 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/9e977784-b872-42a0-b892-a44d3aa48bc6",
-      "sellAs": "single",
-      "sellPrice": 17100000,
-      "cost": 13362000,
-      "profit": 3402706,
-      "unitsPerDay": 10.24,
-      "profitPerDay": 34849630,
-      "listings": 41,
-      "salesPerDay": 102.42,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Diamond Axe (Efficiency 5)",
-      "url": "https://donut.auction/item/e1792ede-23a7-45da-bf55-7793ff7a4929",
-      "sellAs": "single",
-      "sellPrice": 489000,
-      "cost": 131858,
-      "profit": 347554,
-      "unitsPerDay": 100,
-      "profitPerDay": 34755358,
-      "listings": 83,
+      "profitPerDay": 36203333,
+      "listings": 367,
+      "salesPerDay": 1924,
       "how": {
         "by": "order"
       }
@@ -293,13 +146,58 @@
       "name": "Netherite Chestplate (Mending, Protection 4, Thorns 3, Unbreaking 3)",
       "url": "https://donut.auction/item/cf276001-90dc-4791-9742-1be003a5b2fe",
       "sellAs": "single",
-      "sellPrice": 11500000,
+      "sellPrice": 11475000,
       "cost": 9180000,
-      "profit": 2094510,
-      "unitsPerDay": 16.49,
-      "profitPerDay": 34540485,
+      "profit": 2070000,
+      "unitsPerDay": 16.74,
+      "profitPerDay": 34648155,
+      "listings": 38,
+      "salesPerDay": 225.66,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Netherite Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Soul Speed 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/fe7eb1c2-78a5-477d-8ea6-0f550dafc085",
+      "sellAs": "single",
+      "sellPrice": 18200000,
+      "cost": 13872000,
+      "profit": 3971137,
+      "unitsPerDay": 8.14,
+      "profitPerDay": 32311730,
+      "listings": 28,
+      "salesPerDay": 205.4,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Netherite Boots (Blast Protection 4, Mending, Unbreaking 3)",
+      "url": "https://donut.auction/item/db0be0cf-8fac-41c9-8aa7-06b6f804e008",
+      "sellAs": "single",
+      "sellPrice": 14487538,
+      "cost": 12546000,
+      "profit": 1657469,
+      "unitsPerDay": 18.55,
+      "profitPerDay": 30748609,
+      "listings": 29,
+      "salesPerDay": 317.27,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Netherite Leggings (Blast Protection 4, Mending, Swift Sneak 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/ff186dbf-50e5-4614-a625-0885c7809ed1",
+      "sellAs": "single",
+      "sellPrice": 19200000,
+      "cost": 17034000,
+      "profit": 1789529,
+      "unitsPerDay": 17.11,
+      "profitPerDay": 30619206,
       "listings": 61,
-      "salesPerDay": 214.06,
+      "salesPerDay": 230.48,
       "how": {
         "by": "order"
       }
@@ -308,13 +206,117 @@
       "name": "Beacon",
       "url": "https://donut.auction/item/972c41e1-63a6-40c1-8226-9491d58e7875",
       "sellAs": "stack of 64",
-      "sellPrice": 132812,
-      "cost": 116280,
-      "profit": 13928,
-      "unitsPerDay": 2463,
-      "profitPerDay": 34311809,
-      "listings": 69,
-      "salesPerDay": 384.91,
+      "sellPrice": 131250,
+      "cost": 116353,
+      "profit": 12324,
+      "unitsPerDay": 2456,
+      "profitPerDay": 30271301,
+      "listings": 65,
+      "salesPerDay": 383.81,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Diamond Axe (Efficiency 5)",
+      "url": "https://donut.auction/item/e1792ede-23a7-45da-bf55-7793ff7a4929",
+      "sellAs": "single",
+      "sellPrice": 497480,
+      "cost": 189720,
+      "profit": 298005,
+      "unitsPerDay": 100,
+      "profitPerDay": 29800509,
+      "listings": 98,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Netherite Helmet (Aqua Affinity, Mending, Protection 4, Respiration 3, Thorns 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/4a09d313-d342-45a0-b6df-a04b12926be4",
+      "sellAs": "single",
+      "sellPrice": 13092918,
+      "cost": 10200000,
+      "profit": 2636194,
+      "unitsPerDay": 10.93,
+      "profitPerDay": 28803979,
+      "listings": 44,
+      "salesPerDay": 170.21,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Netherite Boots (Mending, Protection 4, Unbreaking 3)",
+      "url": "https://donut.auction/item/8b1c4093-c548-4de5-9714-0380109408be",
+      "sellAs": "single",
+      "sellPrice": 13300000,
+      "cost": 10302000,
+      "profit": 2737216,
+      "unitsPerDay": 10.51,
+      "profitPerDay": 28762374,
+      "listings": 8,
+      "salesPerDay": 194.31,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Diamond Sword (Fire Aspect 2, Knockback 1, Looting 3, Mending, Sharpness 5, Sweeping Edge 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/86c3dae4-7772-47a5-86d2-15b53cffc1eb",
+      "sellAs": "single",
+      "sellPrice": 2725914,
+      "cost": 698700,
+      "profit": 1973764,
+      "unitsPerDay": 14.51,
+      "profitPerDay": 28645853,
+      "listings": 18,
+      "salesPerDay": 145.13,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Diamond Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Soul Speed 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/41edc497-c230-407a-b3f9-140409d9621b",
+      "sellAs": "single",
+      "sellPrice": 3000000,
+      "cost": 1229100,
+      "profit": 1712076,
+      "unitsPerDay": 16.65,
+      "profitPerDay": 28497939,
+      "listings": 31,
+      "salesPerDay": 176.47,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Trident (Impaling 5, Mending, Riptide 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/b639b2e7-8eb8-4014-b7db-751f9eb52350",
+      "sellAs": "single",
+      "sellPrice": 2132129,
+      "cost": 1347857,
+      "profit": 742465,
+      "unitsPerDay": 37.37,
+      "profitPerDay": 27744565,
+      "listings": 36,
+      "salesPerDay": 373.68,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Netherite Chestplate (Blast Protection 4, Mending, Unbreaking 3)",
+      "url": "https://donut.auction/item/32c018ec-c1be-4d96-a398-90cc69364812",
+      "sellAs": "single",
+      "sellPrice": 12839577,
+      "cost": 9588000,
+      "profit": 2999821,
+      "unitsPerDay": 9.07,
+      "profitPerDay": 27198012,
+      "listings": 27,
+      "salesPerDay": 159.6,
       "how": {
         "by": "order"
       }
@@ -323,13 +325,43 @@
       "name": "Diamond Sword (Fire Aspect 2, Knockback 2, Looting 3, Mending, Sharpness 5, Sweeping Edge 3, Unbreaking 3)",
       "url": "https://donut.auction/item/110e52ec-7f76-4050-8458-676a9f228592",
       "sellAs": "single",
-      "sellPrice": 2139049,
-      "cost": 1442571,
-      "profit": 654536,
-      "unitsPerDay": 52.08,
-      "profitPerDay": 34089799,
-      "listings": 40,
-      "salesPerDay": 520.82,
+      "sellPrice": 2100000,
+      "cost": 1530000,
+      "profit": 528824,
+      "unitsPerDay": 51.06,
+      "profitPerDay": 27002670,
+      "listings": 43,
+      "salesPerDay": 510.62,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Sponge",
+      "url": "https://donut.auction/item/48c98dcf-3c4b-4065-a83c-e5c1a34ae7a7",
+      "sellAs": "single",
+      "sellPrice": 1418790,
+      "cost": 1122000,
+      "profit": 268971,
+      "unitsPerDay": 100,
+      "profitPerDay": 26897108,
+      "listings": 131,
+      "salesPerDay": 1116,
+      "how": {
+        "by": "order"
+      }
+    },
+    {
+      "name": "Diamond Leggings (Blast Protection 4, Mending, Swift Sneak 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/23c39636-72ce-4bed-9239-e79c1817ef59",
+      "sellAs": "single",
+      "sellPrice": 5844521,
+      "cost": 4080000,
+      "profit": 1649922,
+      "unitsPerDay": 16.04,
+      "profitPerDay": 26466091,
+      "listings": 53,
+      "salesPerDay": 281.59,
       "how": {
         "by": "order"
       }
@@ -338,43 +370,13 @@
       "name": "Diamond Chestplate (Mending, Protection 4, Thorns 3, Unbreaking 3)",
       "url": "https://donut.auction/item/70426820-8907-4239-a3ec-049046576d22",
       "sellAs": "single",
-      "sellPrice": 1337649,
-      "cost": 558311,
-      "profit": 753110,
-      "unitsPerDay": 43.83,
-      "profitPerDay": 33009371,
-      "listings": 10,
-      "salesPerDay": 438.31,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Wither Skeleton Skull",
-      "url": "https://donut.auction/item/fe2cbb5c-2942-4c11-ab55-4221147a938a",
-      "sellAs": "stack of 64",
-      "sellPrice": 31250,
-      "cost": 24707,
-      "profit": 5931,
-      "unitsPerDay": 5352,
-      "profitPerDay": 31743464,
-      "listings": 172,
-      "salesPerDay": 836.33,
-      "how": {
-        "by": "order"
-      }
-    },
-    {
-      "name": "Netherite Pickaxe (Efficiency 5, Mending, Silk Touch, Unbreaking 3)",
-      "url": "https://donut.auction/item/199f3218-84ed-48a0-8ed7-a53a8f0cc5f2",
-      "sellAs": "single",
-      "sellPrice": 6200000,
-      "cost": 5598667,
-      "profit": 479765,
-      "unitsPerDay": 63.78,
-      "profitPerDay": 30599544,
-      "listings": 254,
-      "salesPerDay": 637.8,
+      "sellPrice": 1348799,
+      "cost": 714000,
+      "profit": 608352,
+      "unitsPerDay": 43.25,
+      "profitPerDay": 26311618,
+      "listings": 11,
+      "salesPerDay": 432.51,
       "how": {
         "by": "order"
       }
@@ -385,60 +387,60 @@
       "id": "95560bf1-3e5d-4752-962b-33a6a628309d",
       "name": "Elytra (Mending, Unbreaking 3)",
       "url": "https://donut.auction/item/95560bf1-3e5d-4752-962b-33a6a628309d",
-      "price": 660000000,
+      "price": 659000000,
       "single": {
-        "price": 660000000,
-        "listings": 303
+        "price": 659000000,
+        "listings": 325
       },
       "bestOrder": {
-        "price": 630000000,
-        "orders": 1455,
-        "unitsWanted": 17261250772
+        "price": 631000000,
+        "orders": 1450,
+        "unitsWanted": 16261371214
       },
-      "listings": 303,
-      "change24hPercent": -1.05,
-      "salesPerDay": 865.2,
-      "volumePerDay": 549152435633
+      "listings": 325,
+      "change24hPercent": -1.2,
+      "salesPerDay": 855.85,
+      "volumePerDay": 544195600201
     },
     {
       "id": "d355387f-dfdc-4029-80f0-eb4de3412f8e",
       "name": "Shard Pickaxe (Efficiency 5, Mending, Silk Touch, Unbreaking 3)",
       "url": "https://donut.auction/item/d355387f-dfdc-4029-80f0-eb4de3412f8e",
-      "price": 22800000,
+      "price": 24400000,
       "single": {
-        "price": 22800000,
-        "listings": 634
+        "price": 24400000,
+        "listings": 500
       },
-      "listings": 634,
-      "change24hPercent": -6.56
+      "listings": 500,
+      "change24hPercent": 0
     },
     {
       "id": "4354119e-f9ce-4e9d-bd75-662309528de0",
       "name": "Dragon Head",
       "url": "https://donut.auction/item/4354119e-f9ce-4e9d-bd75-662309528de0",
-      "price": 166000000,
+      "price": 169000000,
       "single": {
-        "price": 166000000,
-        "listings": 122
+        "price": 169000000,
+        "listings": 98
       },
       "bestOrder": {
-        "price": 162000000,
+        "price": 160000000,
         "orders": 419,
-        "unitsWanted": 34386635
+        "unitsWanted": 34397761
       },
-      "listings": 127,
-      "change24hPercent": 1.22,
-      "salesPerDay": 517.38,
-      "volumePerDay": 85884560868
+      "listings": 103,
+      "change24hPercent": 3.05,
+      "salesPerDay": 523.15,
+      "volumePerDay": 88413058764
     },
     {
       "id": "759ec2f1-84e5-44ff-8a9b-0d9120ba3d2c",
       "name": "Block of Netherite",
       "url": "https://donut.auction/item/759ec2f1-84e5-44ff-8a9b-0d9120ba3d2c",
-      "price": 157000000,
+      "price": 159000000,
       "single": {
-        "price": 157000000,
-        "listings": 127
+        "price": 159000000,
+        "listings": 100
       },
       "stack": {
         "price": 11700000000,
@@ -446,38 +448,38 @@
         "listings": 1
       },
       "bestOrder": {
-        "price": 148000000,
-        "orders": 343,
-        "unitsWanted": 1100277064
+        "price": 150000000,
+        "orders": 341,
+        "unitsWanted": 1100276205
       },
-      "listings": 136,
-      "change24hPercent": 1.62,
-      "salesPerDay": 519.31,
-      "volumePerDay": 81013079752
+      "listings": 109,
+      "change24hPercent": 2.91,
+      "salesPerDay": 522.19,
+      "volumePerDay": 81461617278
     },
     {
       "id": "c5e2b819-5679-408f-ac72-93dc0de5e048",
       "name": "Gilded Blackstone",
       "url": "https://donut.auction/item/c5e2b819-5679-408f-ac72-93dc0de5e048",
-      "price": 6600000,
+      "price": 6700000,
       "single": {
-        "price": 6600000,
-        "listings": 377
+        "price": 6700000,
+        "listings": 418
       },
       "stack": {
-        "price": 438000000,
+        "price": 428000000,
         "size": 64,
-        "listings": 7
+        "listings": 13
       },
       "bestOrder": {
-        "price": 6400000,
-        "orders": 555,
-        "unitsWanted": 1844522
+        "price": 6200000,
+        "orders": 542,
+        "unitsWanted": 1935537
       },
-      "listings": 435,
-      "change24hPercent": -4.35,
-      "salesPerDay": 3998,
-      "volumePerDay": 61705621243,
+      "listings": 485,
+      "change24hPercent": -2.9,
+      "salesPerDay": 3948,
+      "volumePerDay": 60375706680,
       "box": {
         "price": 13200000000,
         "size": 1728,
@@ -488,154 +490,155 @@
       "id": "d8bdc384-0c66-47c4-bcdf-1447f818c306",
       "name": "Totem of Undying",
       "url": "https://donut.auction/item/d8bdc384-0c66-47c4-bcdf-1447f818c306",
-      "price": 29200,
+      "price": 29300,
       "single": {
-        "price": 29200,
-        "listings": 966
+        "price": 29300,
+        "listings": 1274,
+        "cheapest": 29500
       },
       "bestOrder": {
-        "price": 17800,
-        "orders": 769,
-        "unitsWanted": 1128026891
+        "price": 22000,
+        "orders": 783,
+        "unitsWanted": 1128376923
       },
-      "listings": 966,
-      "change24hPercent": -2.67,
+      "listings": 1274,
+      "change24hPercent": -2.33,
       "box": {
-        "price": 765000,
+        "price": 714000,
         "size": 27,
-        "listings": 85
+        "listings": 142
       }
     },
     {
       "id": "28f4fedc-433f-44c7-848d-c616d5a159c2",
       "name": "Ancient Debris",
       "url": "https://donut.auction/item/28f4fedc-433f-44c7-848d-c616d5a159c2",
-      "price": 8100000,
+      "price": 8500000,
       "single": {
-        "price": 8100000,
-        "listings": 430
+        "price": 8500000,
+        "listings": 366
       },
       "stack": {
-        "price": 561000000,
+        "price": 556000000,
         "size": 64,
-        "listings": 15
+        "listings": 18
       },
       "bestOrder": {
-        "price": 7800000,
-        "orders": 503,
-        "unitsWanted": 3346387702
+        "price": 7900000,
+        "orders": 526,
+        "unitsWanted": 3351701666
       },
-      "listings": 458,
-      "change24hPercent": -3.57,
-      "salesPerDay": 1973,
-      "volumePerDay": 48671551090
+      "listings": 403,
+      "change24hPercent": 1.19,
+      "salesPerDay": 1984,
+      "volumePerDay": 49151180311
     },
     {
       "id": "e5bce2cd-c5d1-42c2-9f3a-86f298c6ecff",
       "name": "Netherite Ingot",
       "url": "https://donut.auction/item/e5bce2cd-c5d1-42c2-9f3a-86f298c6ecff",
-      "price": 18100000,
+      "price": 17200000,
       "single": {
-        "price": 18100000,
-        "listings": 353
+        "price": 17200000,
+        "listings": 474
       },
       "stack": {
         "price": 1300000000,
         "size": 64,
-        "listings": 2
+        "listings": 3
       },
       "bestOrder": {
-        "price": 17000000,
+        "price": 16600000,
         "orders": 726,
-        "unitsWanted": 2001718057
+        "unitsWanted": 2001739092
       },
-      "listings": 370,
-      "change24hPercent": 7.42,
-      "salesPerDay": 2507,
-      "volumePerDay": 47106970485
-    },
-    {
-      "id": "162ff9c5-7d78-4a8c-a8f1-3eca404b6273",
-      "name": "Deepslate Emerald Ore",
-      "url": "https://donut.auction/item/162ff9c5-7d78-4a8c-a8f1-3eca404b6273",
-      "price": 1600000,
-      "single": {
-        "price": 1600000,
-        "listings": 232,
-        "cheapest": 1500000
-      },
-      "stack": {
-        "price": 87300000,
-        "size": 64,
-        "listings": 125
-      },
-      "bestOrder": {
-        "price": 1200000,
-        "orders": 99,
-        "unitsWanted": 1259230
-      },
-      "listings": 407,
-      "change24hPercent": 10.34,
-      "salesPerDay": 2476,
-      "volumePerDay": 31354726545,
-      "box": {
-        "price": 3000000000,
-        "size": 1728,
-        "listings": 1
-      }
+      "listings": 492,
+      "change24hPercent": 2.08,
+      "salesPerDay": 2464,
+      "volumePerDay": 46098322451
     },
     {
       "id": "dcfb3245-d126-43df-b62d-6fb7df8515f5",
       "name": "Bottle o' Enchanting",
       "url": "https://donut.auction/item/dcfb3245-d126-43df-b62d-6fb7df8515f5",
-      "price": 5031,
+      "price": 5562,
       "single": {
         "price": 30600,
-        "listings": 2,
-        "cheapest": 20400000
+        "listings": 77,
+        "cheapest": 29500
       },
       "stack": {
-        "price": 322000,
+        "price": 356000,
         "size": 64,
-        "listings": 695
+        "listings": 385,
+        "cheapest": 408000
       },
       "bestOrder": {
-        "price": 4500,
-        "orders": 208,
-        "unitsWanted": 13697084
+        "price": 5000,
+        "orders": 217,
+        "unitsWanted": 14077082
       },
-      "listings": 981,
-      "change24hPercent": -5.57,
+      "listings": 712,
+      "change24hPercent": 4.4,
       "box": {
         "price": 9100000,
         "size": 1728,
-        "listings": 24
+        "listings": 37
+      }
+    },
+    {
+      "id": "162ff9c5-7d78-4a8c-a8f1-3eca404b6273",
+      "name": "Deepslate Emerald Ore",
+      "url": "https://donut.auction/item/162ff9c5-7d78-4a8c-a8f1-3eca404b6273",
+      "price": 1500000,
+      "single": {
+        "price": 1500000,
+        "listings": 272
+      },
+      "stack": {
+        "price": 87100000,
+        "size": 64,
+        "listings": 137
+      },
+      "bestOrder": {
+        "price": 1200000,
+        "orders": 101,
+        "unitsWanted": 1260822
+      },
+      "listings": 472,
+      "change24hPercent": 3.45,
+      "salesPerDay": 2442,
+      "volumePerDay": 32306382555,
+      "box": {
+        "price": 2400000000,
+        "size": 1728,
+        "listings": 2
       }
     },
     {
       "id": "29608e5c-9dbb-4c7c-8452-8d0e561533c0",
       "name": "Enchanted Golden Apple",
       "url": "https://donut.auction/item/29608e5c-9dbb-4c7c-8452-8d0e561533c0",
-      "price": 2500000,
+      "price": 2400000,
       "single": {
-        "price": 2500000,
-        "listings": 541,
-        "cheapest": 2600000
+        "price": 2400000,
+        "listings": 746,
+        "cheapest": 2500000
       },
       "stack": {
-        "price": 168000000,
+        "price": 166000000,
         "size": 64,
-        "listings": 35
+        "listings": 56
       },
       "bestOrder": {
         "price": 2300000,
-        "orders": 283,
-        "unitsWanted": 10400866
+        "orders": 287,
+        "unitsWanted": 10395979
       },
-      "listings": 663,
-      "change24hPercent": -5.66,
-      "salesPerDay": 2709,
-      "volumePerDay": 25225440926,
+      "listings": 892,
+      "change24hPercent": -9.43,
+      "salesPerDay": 2707,
+      "volumePerDay": 24901223506,
       "box": {
         "price": 7800000000,
         "size": 1728,
@@ -646,40 +649,40 @@
       "id": "6ebd1b8b-10a9-463f-879b-92c7df51f3f8",
       "name": "Shard Sell Axe (Efficiency 5, Mending, Unbreaking 3)",
       "url": "https://donut.auction/item/6ebd1b8b-10a9-463f-879b-92c7df51f3f8",
-      "price": 59900000,
+      "price": 48900000,
       "single": {
-        "price": 59900000,
-        "listings": 42,
-        "cheapest": 60100000
+        "price": 48900000,
+        "listings": 49,
+        "cheapest": 50900000
       },
-      "listings": 42,
-      "change24hPercent": 73.12,
-      "salesPerDay": 648.98,
-      "volumePerDay": 21613844519
+      "listings": 49,
+      "change24hPercent": 41.33,
+      "salesPerDay": 642.53,
+      "volumePerDay": 21650397494
     },
     {
       "id": "57abdefd-7b49-4ce4-959a-48bc4db3dc5e",
       "name": "Piston",
       "url": "https://donut.auction/item/57abdefd-7b49-4ce4-959a-48bc4db3dc5e",
-      "price": 4781,
+      "price": 4734,
       "single": {
         "price": 40800,
-        "listings": 8,
-        "cheapest": 24900000
+        "listings": 27,
+        "cheapest": 20400
       },
       "stack": {
-        "price": 306000,
+        "price": 303000,
         "size": 64,
-        "listings": 141,
+        "listings": 101,
         "cheapest": 336000
       },
       "bestOrder": {
-        "price": 2500,
-        "orders": 35,
-        "unitsWanted": 424495
+        "price": 2000,
+        "orders": 37,
+        "unitsWanted": 424455
       },
-      "listings": 167,
-      "change24hPercent": 46.41,
+      "listings": 165,
+      "change24hPercent": 44.98,
       "box": {
         "price": 9500000,
         "size": 1728,
@@ -690,11 +693,10 @@
       "id": "e58775d1-ff00-420a-8c3c-6b8ca36c67cc",
       "name": "Piglin Head",
       "url": "https://donut.auction/item/e58775d1-ff00-420a-8c3c-6b8ca36c67cc",
-      "price": 1700000,
+      "price": 1500000,
       "single": {
-        "price": 1700000,
-        "listings": 357,
-        "cheapest": 1500000
+        "price": 1500000,
+        "listings": 381
       },
       "stack": {
         "price": 103000000,
@@ -702,36 +704,35 @@
         "listings": 38
       },
       "bestOrder": {
-        "price": 1300000,
-        "orders": 143,
-        "unitsWanted": 3306198
+        "price": 1400000,
+        "orders": 139,
+        "unitsWanted": 3307217
       },
-      "listings": 438,
-      "change24hPercent": 13.33
+      "listings": 460,
+      "change24hPercent": 0
     },
     {
       "id": "43a96e6f-ebd5-4fe8-8768-b46272d1d91d",
       "name": "End Crystal",
       "url": "https://donut.auction/item/43a96e6f-ebd5-4fe8-8768-b46272d1d91d",
-      "price": 9266,
+      "price": 10516,
       "single": {
-        "price": 26000,
-        "listings": 128,
-        "cheapest": 25500
+        "price": 25500,
+        "listings": 85,
+        "cheapest": 19300
       },
       "stack": {
-        "price": 593000,
+        "price": 673000,
         "size": 64,
-        "listings": 785,
-        "cheapest": 596000
+        "listings": 862
       },
       "bestOrder": {
-        "price": 8700,
-        "orders": 138,
-        "unitsWanted": 3238568
+        "price": 8600,
+        "orders": 139,
+        "unitsWanted": 3149821
       },
-      "listings": 1291,
-      "change24hPercent": -2.95,
+      "listings": 1343,
+      "change24hPercent": 10.15,
       "box": {
         "price": 15300000,
         "size": 1728,
@@ -739,73 +740,26 @@
       }
     },
     {
-      "id": "f3734250-df6d-4758-8ef3-4e2418a1ecd8",
-      "name": "Diamond Leggings (Blast Protection 4, Mending, Unbreaking 3)",
-      "url": "https://donut.auction/item/f3734250-df6d-4758-8ef3-4e2418a1ecd8",
-      "price": 591000,
+      "id": "76f7c79f-776b-4634-8d46-f95622fe3fd7",
+      "name": "Block of Diamond",
+      "url": "https://donut.auction/item/76f7c79f-776b-4634-8d46-f95622fe3fd7",
+      "price": 95312,
       "single": {
-        "price": 591000,
-        "listings": 219,
-        "cheapest": 487000
-      },
-      "bestOrder": {
-        "price": 420000,
-        "orders": 45,
-        "unitsWanted": 28125
-      },
-      "listings": 219,
-      "change24hPercent": 34.93
-    },
-    {
-      "id": "5a3e1689-631a-46f7-9a6b-53c18a595dec",
-      "name": "Respawn Anchor",
-      "url": "https://donut.auction/item/5a3e1689-631a-46f7-9a6b-53c18a595dec",
-      "price": 101000,
-      "single": {
-        "price": 101000,
-        "listings": 236,
-        "cheapest": 102000
+        "price": 112000,
+        "listings": 174
       },
       "stack": {
         "price": 6100000,
         "size": 64,
-        "listings": 183
+        "listings": 259
       },
       "bestOrder": {
-        "price": 89100,
-        "orders": 170,
-        "unitsWanted": 100895070
+        "price": 90300,
+        "orders": 208,
+        "unitsWanted": 527494
       },
-      "listings": 599,
-      "change24hPercent": -0.98,
-      "box": {
-        "price": 163000000,
-        "size": 1728,
-        "listings": 10
-      }
-    },
-    {
-      "id": "76f7c79f-776b-4634-8d46-f95622fe3fd7",
-      "name": "Block of Diamond",
-      "url": "https://donut.auction/item/76f7c79f-776b-4634-8d46-f95622fe3fd7",
-      "price": 93750,
-      "single": {
-        "price": 122000,
-        "listings": 251,
-        "cheapest": 102000
-      },
-      "stack": {
-        "price": 6000000,
-        "size": 64,
-        "listings": 284
-      },
-      "bestOrder": {
-        "price": 87600,
-        "orders": 203,
-        "unitsWanted": 525359
-      },
-      "listings": 740,
-      "change24hPercent": -1.64,
+      "listings": 632,
+      "change24hPercent": 0,
       "box": {
         "price": 224000000,
         "size": 1728,
@@ -813,78 +767,123 @@
       }
     },
     {
+      "id": "f3734250-df6d-4758-8ef3-4e2418a1ecd8",
+      "name": "Diamond Leggings (Blast Protection 4, Mending, Unbreaking 3)",
+      "url": "https://donut.auction/item/f3734250-df6d-4758-8ef3-4e2418a1ecd8",
+      "price": 483000,
+      "single": {
+        "price": 483000,
+        "listings": 304,
+        "cheapest": 447000
+      },
+      "bestOrder": {
+        "price": 420000,
+        "orders": 43,
+        "unitsWanted": 27676
+      },
+      "listings": 304,
+      "change24hPercent": 10.27
+    },
+    {
+      "id": "5a3e1689-631a-46f7-9a6b-53c18a595dec",
+      "name": "Respawn Anchor",
+      "url": "https://donut.auction/item/5a3e1689-631a-46f7-9a6b-53c18a595dec",
+      "price": 89062,
+      "single": {
+        "price": 100000,
+        "listings": 281,
+        "cheapest": 91800
+      },
+      "stack": {
+        "price": 5700000,
+        "size": 64,
+        "listings": 395
+      },
+      "bestOrder": {
+        "price": 87900,
+        "orders": 152,
+        "unitsWanted": 100788712
+      },
+      "listings": 1031,
+      "change24hPercent": -4.2,
+      "box": {
+        "price": 163000000,
+        "size": 1728,
+        "listings": 10
+      }
+    },
+    {
       "id": "f983bf81-b0fa-4933-82af-9a196c919773",
       "name": "Diamond Helmet (Mending, Protection 4, Unbreaking 3)",
       "url": "https://donut.auction/item/f983bf81-b0fa-4933-82af-9a196c919773",
-      "price": 571000,
+      "price": 425000,
       "single": {
-        "price": 571000,
-        "listings": 212,
-        "cheapest": 809000
+        "price": 425000,
+        "listings": 304,
+        "cheapest": 487000
       },
       "bestOrder": {
-        "price": 351000,
+        "price": 385000,
         "orders": 56,
-        "unitsWanted": 8733
+        "unitsWanted": 8110
       },
-      "listings": 212,
-      "change24hPercent": 32.48
-    },
-    {
-      "id": "ba15df06-11a8-4249-b6be-c31cff25fb3e",
-      "name": "Netherite Chestplate (Mending, Protection 4, Unbreaking 3)",
-      "url": "https://donut.auction/item/ba15df06-11a8-4249-b6be-c31cff25fb3e",
-      "price": 10700000,
-      "single": {
-        "price": 10700000,
-        "listings": 442,
-        "cheapest": 10600000
-      },
-      "bestOrder": {
-        "price": 8900000,
-        "orders": 34,
-        "unitsWanted": 2273
-      },
-      "listings": 442,
-      "change24hPercent": -7.36,
-      "salesPerDay": 1095,
-      "volumePerDay": 11610266439
+      "listings": 304,
+      "change24hPercent": -1.39
     },
     {
       "id": "31ff0d2c-2c4f-46c7-94e9-a335a4a85b77",
       "name": "Diamond Pickaxe (Efficiency 5, Mending, Silk Touch, Unbreaking 3)",
       "url": "https://donut.auction/item/31ff0d2c-2c4f-46c7-94e9-a335a4a85b77",
-      "price": 714000,
+      "price": 631000,
       "single": {
-        "price": 714000,
-        "listings": 335,
-        "cheapest": 784000
+        "price": 631000,
+        "listings": 379,
+        "cheapest": 723000
       },
       "bestOrder": {
-        "price": 543000,
-        "orders": 58,
-        "unitsWanted": 7545
+        "price": 575000,
+        "orders": 67,
+        "unitsWanted": 7945
       },
-      "listings": 335,
-      "change24hPercent": -5.31
+      "listings": 379,
+      "change24hPercent": -16.31
+    },
+    {
+      "id": "ba15df06-11a8-4249-b6be-c31cff25fb3e",
+      "name": "Netherite Chestplate (Mending, Protection 4, Unbreaking 3)",
+      "url": "https://donut.auction/item/ba15df06-11a8-4249-b6be-c31cff25fb3e",
+      "price": 10900000,
+      "single": {
+        "price": 10900000,
+        "listings": 435
+      },
+      "bestOrder": {
+        "price": 10100000,
+        "orders": 40,
+        "unitsWanted": 2333
+      },
+      "listings": 435,
+      "change24hPercent": -5.63,
+      "salesPerDay": 1087,
+      "volumePerDay": 11628873933
     },
     {
       "id": "68ecff58-4def-4c05-9d06-df19afbcbdf0",
       "name": "Diamond Boots (Blast Protection 4, Mending, Unbreaking 3)",
       "url": "https://donut.auction/item/68ecff58-4def-4c05-9d06-df19afbcbdf0",
-      "price": 550000,
+      "price": 494000,
       "single": {
-        "price": 550000,
-        "listings": 104,
-        "cheapest": 465000
+        "price": 494000,
+        "listings": 118,
+        "cheapest": 376000
       },
       "bestOrder": {
-        "price": 350000,
-        "orders": 22,
-        "unitsWanted": 13574
+        "price": 255000,
+        "orders": 21,
+        "unitsWanted": 13882
       },
-      "listings": 104,
-      "change24hPercent": 38.54
+      "listings": 118,
+      "change24hPercent": 24.43
     },
     {
       "id": "0fd31614-a1ed-481b-beb9-7fa587cb516d",
@@ -893,17 +892,18 @@
       "price": 11200000,
       "single": {
         "price": 11200000,
-        "listings": 172
+        "listings": 188,
+        "cheapest": 11300000
       },
       "bestOrder": {
-        "price": 10800000,
+        "price": 9600000,
         "orders": 17,
-        "unitsWanted": 1485
+        "unitsWanted": 1452
       },
-      "listings": 172,
+      "listings": 188,
       "change24hPercent": 0,
-      "salesPerDay": 761.53,
-      "volumePerDay": 8529161209
+      "salesPerDay": 751.7,
+      "volumePerDay": 8456654947
     },
     {
       "id": "c4c7f62a-d21a-4e94-b6a3-355a15349705",
@@ -915,71 +915,91 @@
         "listings": 11
       },
       "bestOrder": {
-        "price": 622000000,
-        "orders": 911,
-        "unitsWanted": 4971681777
+        "price": 620000000,
+        "orders": 897,
+        "unitsWanted": 4971682461
       },
       "listings": 11,
       "change24hPercent": 1.04,
-      "salesPerDay": 13.08,
-      "volumePerDay": 8419485063
+      "salesPerDay": 12.54,
+      "volumePerDay": 8090326469
     },
     {
       "id": "c3bb54c9-b312-404a-93e9-18444c428384",
       "name": "Netherite Leggings (Mending, Protection 4, Swift Sneak 3, Unbreaking 3)",
       "url": "https://donut.auction/item/c3bb54c9-b312-404a-93e9-18444c428384",
-      "price": 11200000,
+      "price": 11000000,
       "single": {
-        "price": 11200000,
-        "listings": 158,
-        "cheapest": 11100000
+        "price": 11000000,
+        "listings": 170,
+        "cheapest": 11400000
       },
       "bestOrder": {
-        "price": 8200000,
-        "orders": 13,
-        "unitsWanted": 586
+        "price": 9200000,
+        "orders": 14,
+        "unitsWanted": 603
       },
-      "listings": 158,
-      "change24hPercent": -8.2,
-      "salesPerDay": 714.54,
-      "volumePerDay": 7931416525
+      "listings": 170,
+      "change24hPercent": -9.84,
+      "salesPerDay": 705.41,
+      "volumePerDay": 7900640884
     },
     {
       "id": "bdd54949-6e40-4f75-a516-b3f076f067ba",
       "name": "Diamond Chestplate (Mending, Protection 4, Unbreaking 3)",
       "url": "https://donut.auction/item/bdd54949-6e40-4f75-a516-b3f076f067ba",
-      "price": 503000,
+      "price": 407000,
       "single": {
-        "price": 503000,
-        "listings": 157,
-        "cheapest": 510000
+        "price": 407000,
+        "listings": 423,
+        "cheapest": 404000
       },
       "bestOrder": {
-        "price": 311000,
-        "orders": 57,
-        "unitsWanted": 22322
+        "price": 321000,
+        "orders": 63,
+        "unitsWanted": 23480
       },
-      "listings": 157,
-      "change24hPercent": 25.28
+      "listings": 423,
+      "change24hPercent": 1.37
     },
     {
       "id": "75bed7fd-1d96-4b75-b3d8-0dd2820bb8b9",
       "name": "Netherite Leggings (Blast Protection 4, Mending, Unbreaking 3)",
       "url": "https://donut.auction/item/75bed7fd-1d96-4b75-b3d8-0dd2820bb8b9",
-      "price": 15300000,
+      "price": 14900000,
       "single": {
-        "price": 15300000,
-        "listings": 137
+        "price": 14900000,
+        "listings": 146
       },
       "bestOrder": {
-        "price": 10600000,
-        "orders": 13,
-        "unitsWanted": 406
+        "price": 11400000,
+        "orders": 15,
+        "unitsWanted": 417
       },
-      "listings": 137,
-      "change24hPercent": 1.32,
-      "salesPerDay": 495.09,
-      "volumePerDay": 6832668880
+      "listings": 146,
+      "change24hPercent": -1.32,
+      "salesPerDay": 479.28,
+      "volumePerDay": 6619130085
+    },
+    {
+      "id": "b4865b9d-3dfc-413d-9aeb-74aa2bce58d9",
+      "name": "Netherite Boots (Depth Strider 3, Feather Falling 4, Mending, Protection 4, Soul Speed 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/b4865b9d-3dfc-413d-9aeb-74aa2bce58d9",
+      "price": 11400000,
+      "single": {
+        "price": 11400000,
+        "listings": 77,
+        "cheapest": 11500000
+      },
+      "bestOrder": {
+        "price": 8600000,
+        "orders": 10,
+        "unitsWanted": 304
+      },
+      "listings": 77,
+      "change24hPercent": 1.79,
+      "salesPerDay": 541.48,
+      "volumePerDay": 6226981416
     },
     {
       "id": "65e279ce-4b6b-469c-894a-f3ff11456193",
@@ -988,164 +1008,148 @@
       "price": 20312,
       "single": {
         "price": 45900,
-        "listings": 147,
-        "cheapest": 40800
+        "listings": 122,
+        "cheapest": 30600
       },
       "stack": {
         "price": 1300000,
         "size": 64,
-        "listings": 409,
-        "cheapest": 1400000
+        "listings": 472
       },
       "bestOrder": {
-        "price": 18500,
-        "orders": 117,
-        "unitsWanted": 11409119
+        "price": 17600,
+        "orders": 108,
+        "unitsWanted": 11952311
       },
-      "listings": 832,
+      "listings": 911,
       "change24hPercent": 4,
       "box": {
         "price": 40800000,
         "size": 1728,
-        "listings": 5
+        "listings": 4
       }
     },
     {
       "id": "b27d4b73-136a-4b8f-a2cb-8c04c4d5459e",
       "name": "Netherite Sword (Fire Aspect 2, Knockback 2, Looting 3, Mending, Sharpness 5, Sweeping Edge 3, Unbreaking 3)",
       "url": "https://donut.auction/item/b27d4b73-136a-4b8f-a2cb-8c04c4d5459e",
-      "price": 10900000,
+      "price": 10100000,
       "single": {
-        "price": 10900000,
-        "listings": 127,
-        "cheapest": 10800000
+        "price": 10100000,
+        "listings": 137,
+        "cheapest": 9600000
       },
       "bestOrder": {
         "price": 8700000,
-        "orders": 28,
-        "unitsWanted": 2039
+        "orders": 26,
+        "unitsWanted": 2017
       },
-      "listings": 127,
-      "change24hPercent": -9.92,
-      "salesPerDay": 599.25,
-      "volumePerDay": 6471861487
-    },
-    {
-      "id": "b4865b9d-3dfc-413d-9aeb-74aa2bce58d9",
-      "name": "Netherite Boots (Depth Strider 3, Feather Falling 4, Mending, Protection 4, Soul Speed 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/b4865b9d-3dfc-413d-9aeb-74aa2bce58d9",
-      "price": 11700000,
-      "single": {
-        "price": 11700000,
-        "listings": 54
-      },
-      "bestOrder": {
-        "price": 8800000,
-        "orders": 10,
-        "unitsWanted": 265
-      },
-      "listings": 54,
-      "change24hPercent": 4.46,
-      "salesPerDay": 554.68,
-      "volumePerDay": 6412905715
+      "listings": 137,
+      "change24hPercent": -16.53,
+      "salesPerDay": 593.55,
+      "volumePerDay": 5698089402
     },
     {
       "id": "b52d6ece-eb5b-413f-a06c-5389c88ae6d2",
       "name": "Mace (Density 5, Fire Aspect 2, Mending, Unbreaking 3, Wind Burst 3)",
       "url": "https://donut.auction/item/b52d6ece-eb5b-413f-a06c-5389c88ae6d2",
-      "price": 11500000,
+      "price": 10100000,
       "single": {
-        "price": 11500000,
-        "listings": 184
+        "price": 10100000,
+        "listings": 182,
+        "cheapest": 10600000
       },
       "bestOrder": {
-        "price": 8800000,
-        "orders": 23,
-        "unitsWanted": 1753
+        "price": 9700000,
+        "orders": 26,
+        "unitsWanted": 2253
       },
-      "listings": 184,
-      "change24hPercent": 0.44,
-      "salesPerDay": 459.73,
-      "volumePerDay": 5057019826
+      "listings": 182,
+      "change24hPercent": -11.79,
+      "salesPerDay": 455.17,
+      "volumePerDay": 4824783526
     },
     {
       "id": "db0be0cf-8fac-41c9-8aa7-06b6f804e008",
       "name": "Netherite Boots (Blast Protection 4, Mending, Unbreaking 3)",
       "url": "https://donut.auction/item/db0be0cf-8fac-41c9-8aa7-06b6f804e008",
-      "price": 16200000,
+      "price": 15500000,
       "single": {
-        "price": 16200000,
-        "listings": 28,
-        "cheapest": 16100000
+        "price": 15500000,
+        "listings": 26,
+        "cheapest": 15600000
       },
       "bestOrder": {
-        "price": 11900000,
-        "orders": 17,
-        "unitsWanted": 889
+        "price": 12300000,
+        "orders": 20,
+        "unitsWanted": 917
       },
-      "listings": 28,
-      "change24hPercent": -10.99,
-      "salesPerDay": 324.57,
-      "volumePerDay": 4677997668
+      "listings": 26,
+      "change24hPercent": -14.84,
+      "salesPerDay": 317.27,
+      "volumePerDay": 4596427926
     },
     {
       "id": "ff186dbf-50e5-4614-a625-0885c7809ed1",
       "name": "Netherite Leggings (Blast Protection 4, Mending, Swift Sneak 3, Unbreaking 3)",
       "url": "https://donut.auction/item/ff186dbf-50e5-4614-a625-0885c7809ed1",
-      "price": 21300000,
+      "price": 19200000,
       "single": {
-        "price": 21300000,
-        "listings": 47,
-        "cheapest": 21200000
+        "price": 19200000,
+        "listings": 59
       },
       "bestOrder": {
         "price": 16700000,
-        "orders": 16,
-        "unitsWanted": 219
+        "orders": 15,
+        "unitsWanted": 210
       },
-      "listings": 47,
-      "change24hPercent": 4.41,
-      "salesPerDay": 230.11,
-      "volumePerDay": 4620107652
+      "listings": 59,
+      "change24hPercent": -5.88,
+      "salesPerDay": 230.48,
+      "volumePerDay": 4425161226
     },
     {
       "id": "b0394340-f31c-47ea-b113-5561a286ccce",
       "name": "Mace",
       "url": "https://donut.auction/item/b0394340-f31c-47ea-b113-5561a286ccce",
-      "price": 5900000,
+      "price": 6000000,
       "single": {
-        "price": 5900000,
-        "listings": 320
+        "price": 6000000,
+        "listings": 278
       },
       "bestOrder": {
         "price": 5500000,
-        "orders": 139,
-        "unitsWanted": 134558
+        "orders": 144,
+        "unitsWanted": 144073
       },
-      "listings": 320,
-      "change24hPercent": -4.07,
-      "salesPerDay": 712.12,
-      "volumePerDay": 4201507132
+      "listings": 278,
+      "change24hPercent": -2.44,
+      "salesPerDay": 723.74,
+      "volumePerDay": 4342420894
     },
     {
-      "id": "fe7eb1c2-78a5-477d-8ea6-0f550dafc085",
-      "name": "Netherite Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Soul Speed 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/fe7eb1c2-78a5-477d-8ea6-0f550dafc085",
-      "price": 19800000,
+      "id": "f13a38e0-6f86-427d-b103-b9c186bfa26b",
+      "name": "Heavy Core",
+      "url": "https://donut.auction/item/f13a38e0-6f86-427d-b103-b9c186bfa26b",
+      "price": 6100000,
       "single": {
-        "price": 19800000,
-        "listings": 25,
-        "cheapest": 20100000
+        "price": 6100000,
+        "listings": 167
+      },
+      "stack": {
+        "price": 437000000,
+        "size": 64,
+        "listings": 6
       },
       "bestOrder": {
-        "price": 13500000,
-        "orders": 11,
-        "unitsWanted": 1348
+        "price": 5000000,
+        "orders": 56,
+        "unitsWanted": 304656
       },
-      "listings": 25,
-      "change24hPercent": 21.47,
-      "salesPerDay": 207.34,
-      "volumePerDay": 4043096797
+      "listings": 176,
+      "change24hPercent": -6.15,
+      "salesPerDay": 472.04,
+      "volumePerDay": 4126071321
     },
     {
       "id": "199f3218-84ed-48a0-8ed7-a53a8f0cc5f2",
@@ -1154,85 +1158,47 @@
       "price": 6300000,
       "single": {
         "price": 6300000,
-        "listings": 253
+        "listings": 217,
+        "cheapest": 6600000
       },
       "bestOrder": {
-        "price": 5400000,
-        "orders": 25,
-        "unitsWanted": 313
+        "price": 5600000,
+        "orders": 28,
+        "unitsWanted": 289
       },
-      "listings": 253,
+      "listings": 217,
       "change24hPercent": 5.88,
-      "salesPerDay": 636.55,
-      "volumePerDay": 3946597291
+      "salesPerDay": 635.5,
+      "volumePerDay": 3955985937
     },
     {
-      "id": "972c41e1-63a6-40c1-8226-9491d58e7875",
-      "name": "Beacon",
-      "url": "https://donut.auction/item/972c41e1-63a6-40c1-8226-9491d58e7875",
-      "price": 224000,
+      "id": "456e6f8e-5881-41e6-8577-5c9970187731",
+      "name": "Obsidian",
+      "url": "https://donut.auction/item/456e6f8e-5881-41e6-8577-5c9970187731",
+      "price": 620.31,
       "single": {
-        "price": 224000,
-        "listings": 153,
-        "cheapest": 247000
+        "price": 6100,
+        "listings": 142,
+        "cheapest": 10200
       },
       "stack": {
-        "price": 8500000,
+        "price": 39700,
         "size": 64,
-        "listings": 64
+        "listings": 299,
+        "cheapest": 49600
       },
       "bestOrder": {
-        "price": 113000,
-        "orders": 45,
-        "unitsWanted": 545252
+        "price": 218,
+        "orders": 58,
+        "unitsWanted": 7472663
       },
-      "listings": 286,
-      "change24hPercent": -2.4,
-      "salesPerDay": 3552,
-      "volumePerDay": 3915548579,
+      "listings": 632,
+      "change24hPercent": 4.2,
       "box": {
-        "price": 357000000,
+        "price": 969000,
         "size": 1728,
-        "listings": 1
+        "listings": 22
       }
-    },
-    {
-      "id": "26e06fb2-5d5f-435a-a70a-be6bbd786229",
-      "name": "Netherite Helmet (Mending, Protection 4, Unbreaking 3)",
-      "url": "https://donut.auction/item/26e06fb2-5d5f-435a-a70a-be6bbd786229",
-      "price": 13100000,
-      "single": {
-        "price": 13100000,
-        "listings": 91,
-        "cheapest": 13600000
-      },
-      "bestOrder": {
-        "price": 9700000,
-        "orders": 12,
-        "unitsWanted": 252
-      },
-      "listings": 91,
-      "change24hPercent": -14.38,
-      "salesPerDay": 283.88,
-      "volumePerDay": 3816477976
-    },
-    {
-      "id": "62cc41a2-8486-4a07-91aa-e0aaf57efab0",
-      "name": "Diamond Pickaxe (Efficiency 5)",
-      "url": "https://donut.auction/item/62cc41a2-8486-4a07-91aa-e0aaf57efab0",
-      "price": 244000,
-      "single": {
-        "price": 244000,
-        "listings": 192,
-        "cheapest": 407000
-      },
-      "bestOrder": {
-        "price": 135000,
-        "orders": 26,
-        "unitsWanted": 16221
-      },
-      "listings": 192,
-      "change24hPercent": 1.46
     },
     {
       "id": "48c98dcf-3c4b-4065-a83c-e5c1a34ae7a7",
@@ -1241,103 +1207,180 @@
       "price": 1500000,
       "single": {
         "price": 1500000,
-        "listings": 110
+        "listings": 78,
+        "cheapest": 1400000
       },
       "stack": {
-        "price": 86700000,
+        "price": 87700000,
         "size": 64,
-        "listings": 23
+        "listings": 21
       },
       "bestOrder": {
-        "price": 1000000,
-        "orders": 49,
-        "unitsWanted": 156924
+        "price": 1100000,
+        "orders": 53,
+        "unitsWanted": 157351
       },
-      "listings": 181,
+      "listings": 150,
       "change24hPercent": 20,
-      "salesPerDay": 1120,
-      "volumePerDay": 3712130618
+      "salesPerDay": 1145,
+      "volumePerDay": 3859286791
     },
     {
-      "id": "b0781750-f4a7-4346-930c-31a8bbf4492e",
-      "name": "Trident (Mending, Riptide 3, Unbreaking 3)",
-      "url": "https://donut.auction/item/b0781750-f4a7-4346-930c-31a8bbf4492e",
-      "price": 1600000,
+      "id": "71d58613-6d3f-4cfc-8fc7-ea92725f5cd6",
+      "name": "Diamond Helmet (Blast Protection 4, Mending, Unbreaking 3)",
+      "url": "https://donut.auction/item/71d58613-6d3f-4cfc-8fc7-ea92725f5cd6",
+      "price": 451000,
       "single": {
-        "price": 1600000,
-        "listings": 549
+        "price": 451000,
+        "listings": 118,
+        "cheapest": 448000
       },
       "bestOrder": {
-        "price": 1400000,
-        "orders": 19,
-        "unitsWanted": 3955
+        "price": 152000,
+        "orders": 4,
+        "unitsWanted": 8482
       },
-      "listings": 549,
-      "change24hPercent": 0
+      "listings": 118,
+      "change24hPercent": -37.71
+    },
+    {
+      "id": "26e06fb2-5d5f-435a-a70a-be6bbd786229",
+      "name": "Netherite Helmet (Mending, Protection 4, Unbreaking 3)",
+      "url": "https://donut.auction/item/26e06fb2-5d5f-435a-a70a-be6bbd786229",
+      "price": 14200000,
+      "single": {
+        "price": 14200000,
+        "listings": 100,
+        "cheapest": 13700000
+      },
+      "bestOrder": {
+        "price": 9800000,
+        "orders": 12,
+        "unitsWanted": 271
+      },
+      "listings": 100,
+      "change24hPercent": -7.19,
+      "salesPerDay": 283.03,
+      "volumePerDay": 3812082371
+    },
+    {
+      "id": "fe7eb1c2-78a5-477d-8ea6-0f550dafc085",
+      "name": "Netherite Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Soul Speed 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/fe7eb1c2-78a5-477d-8ea6-0f550dafc085",
+      "price": 18300000,
+      "single": {
+        "price": 18300000,
+        "listings": 26
+      },
+      "bestOrder": {
+        "price": 13600000,
+        "orders": 13,
+        "unitsWanted": 1351
+      },
+      "listings": 26,
+      "change24hPercent": 12.27,
+      "salesPerDay": 205.4,
+      "volumePerDay": 3758899046
+    },
+    {
+      "id": "972c41e1-63a6-40c1-8226-9491d58e7875",
+      "name": "Beacon",
+      "url": "https://donut.auction/item/972c41e1-63a6-40c1-8226-9491d58e7875",
+      "price": 131250,
+      "single": {
+        "price": 204000,
+        "listings": 64,
+        "cheapest": 168000
+      },
+      "stack": {
+        "price": 8400000,
+        "size": 64,
+        "listings": 69,
+        "cheapest": 8300000
+      },
+      "bestOrder": {
+        "price": 113000,
+        "orders": 44,
+        "unitsWanted": 543770
+      },
+      "listings": 171,
+      "change24hPercent": -14.29,
+      "salesPerDay": 3531,
+      "volumePerDay": 3714355905,
+      "box": {
+        "price": 357000000,
+        "size": 1728,
+        "listings": 2
+      }
     },
     {
       "id": "0e2e299e-7dcb-4427-a664-3ec4db961b96",
       "name": "Diamond Sword (Sharpness 5)",
       "url": "https://donut.auction/item/0e2e299e-7dcb-4427-a664-3ec4db961b96",
-      "price": 305000,
+      "price": 306000,
       "single": {
-        "price": 305000,
-        "listings": 177,
-        "cheapest": 306000
+        "price": 306000,
+        "listings": 248
       },
       "bestOrder": {
-        "price": 156000,
-        "orders": 29,
-        "unitsWanted": 10491
+        "price": 157000,
+        "orders": 30,
+        "unitsWanted": 10488
       },
-      "listings": 177,
-      "change24hPercent": 23.48
+      "listings": 248,
+      "change24hPercent": 23.89
+    },
+    {
+      "id": "b0781750-f4a7-4346-930c-31a8bbf4492e",
+      "name": "Trident (Mending, Riptide 3, Unbreaking 3)",
+      "url": "https://donut.auction/item/b0781750-f4a7-4346-930c-31a8bbf4492e",
+      "price": 1500000,
+      "single": {
+        "price": 1500000,
+        "listings": 551
+      },
+      "bestOrder": {
+        "price": 1400000,
+        "orders": 20,
+        "unitsWanted": 3895
+      },
+      "listings": 551,
+      "change24hPercent": -6.25
     },
     {
       "id": "ef04e6b2-3f19-4209-8542-0e1dad4497e1",
       "name": "Shulker Box",
       "url": "https://donut.auction/item/ef04e6b2-3f19-4209-8542-0e1dad4497e1",
-      "price": 35100,
+      "price": 30600,
       "single": {
-        "price": 35100,
-        "listings": 249,
-        "cheapest": 70300
+        "price": 30600,
+        "listings": 310
       },
       "bestOrder": {
-        "price": 13000,
-        "orders": 249,
-        "unitsWanted": 1663272
+        "price": 13200,
+        "orders": 245,
+        "unitsWanted": 1662842
       },
-      "listings": 249,
-      "change24hPercent": -39.01
+      "listings": 310,
+      "change24hPercent": -46.83
     },
     {
-      "id": "daffcd1f-e06d-4c29-b534-038ce84070a3",
-      "name": "Hopper",
-      "url": "https://donut.auction/item/daffcd1f-e06d-4c29-b534-038ce84070a3",
-      "price": 14344,
+      "id": "62cc41a2-8486-4a07-91aa-e0aaf57efab0",
+      "name": "Diamond Pickaxe (Efficiency 5)",
+      "url": "https://donut.auction/item/62cc41a2-8486-4a07-91aa-e0aaf57efab0",
+      "price": 260000,
       "single": {
-        "price": 25500,
-        "listings": 55,
-        "cheapest": 29300
-      },
-      "stack": {
-        "price": 918000,
-        "size": 64,
-        "listings": 72
+        "price": 260000,
+        "listings": 242,
+        "cheapest": 254000
       },
       "bestOrder": {
-        "price": 9000,
-        "orders": 146,
-        "unitsWanted": 10944074
+        "price": 120000,
+        "orders": 22,
+        "unitsWanted": 16113
       },
-      "listings": 190,
-      "change24hPercent": 96.15,
-      "box": {
-        "price": 22400000,
-        "size": 1728,
-        "listings": 4
-      }
+      "listings": 242,
+      "change24hPercent": 8.11
     },
     {
       "id": "2d9d4e81-3f1b-4c37-9085-aebbdf8138ec",
@@ -1345,71 +1388,23 @@
       "url": "https://donut.auction/item/2d9d4e81-3f1b-4c37-9085-aebbdf8138ec",
       "price": 6375,
       "single": {
-        "price": 61200,
-        "listings": 53
+        "price": 51000,
+        "listings": 40,
+        "cheapest": 45900
       },
       "stack": {
         "price": 408000,
         "size": 64,
-        "listings": 219,
-        "cheapest": 381000
+        "listings": 145,
+        "cheapest": 428000
       },
       "bestOrder": {
-        "price": 4500,
-        "orders": 81,
-        "unitsWanted": 1305219
+        "price": 4200,
+        "orders": 82,
+        "unitsWanted": 1303852
       },
-      "listings": 342,
+      "listings": 249,
       "change24hPercent": 30.14
-    },
-    {
-      "id": "d3032879-6cb5-41bf-8de4-7ceb1fe8e4c1",
-      "name": "Netherite Boots (Blast Protection 4, Depth Strider 3, Feather Falling 4, Mending, Unbreaking 3)",
-      "url": "https://donut.auction/item/d3032879-6cb5-41bf-8de4-7ceb1fe8e4c1",
-      "price": 20400000,
-      "single": {
-        "price": 20400000,
-        "listings": 29,
-        "cheapest": 20300000
-      },
-      "bestOrder": {
-        "price": 11000000,
-        "orders": 3,
-        "unitsWanted": 13
-      },
-      "listings": 29,
-      "change24hPercent": 20,
-      "salesPerDay": 194.74,
-      "volumePerDay": 3024813851
-    },
-    {
-      "id": "456e6f8e-5881-41e6-8577-5c9970187731",
-      "name": "Obsidian",
-      "url": "https://donut.auction/item/456e6f8e-5881-41e6-8577-5c9970187731",
-      "price": 9100,
-      "single": {
-        "price": 9100,
-        "listings": 247,
-        "cheapest": 3000
-      },
-      "stack": {
-        "price": 35700,
-        "size": 64,
-        "listings": 230,
-        "cheapest": 30600
-      },
-      "bestOrder": {
-        "price": 240,
-        "orders": 65,
-        "unitsWanted": 17931556
-      },
-      "listings": 693,
-      "change24hPercent": -10.78,
-      "box": {
-        "price": 969000,
-        "size": 1728,
-        "listings": 18
-      }
     },
     {
       "id": "4943b692-b266-4db3-8c4e-92ce40c41147",
@@ -1418,15 +1413,15 @@
       "price": 49900,
       "single": {
         "price": 49900,
-        "listings": 467,
-        "cheapest": 40800
+        "listings": 280,
+        "cheapest": 45900
       },
       "bestOrder": {
-        "price": 10000,
-        "orders": 26,
-        "unitsWanted": 138134
+        "price": 11200,
+        "orders": 32,
+        "unitsWanted": 143854
       },
-      "listings": 467,
+      "listings": 280,
       "change24hPercent": 251.41,
       "box": {
         "price": 714000,
@@ -1435,44 +1430,47 @@
       }
     },
     {
+      "id": "deb492d4-1b09-49e6-9072-3a253fad3112",
+      "name": "Block of Emerald",
+      "url": "https://donut.auction/item/deb492d4-1b09-49e6-9072-3a253fad3112",
+      "price": 40800,
+      "single": {
+        "price": 40800,
+        "listings": 232,
+        "cheapest": 76500
+      },
+      "stack": {
+        "price": 1000000,
+        "size": 64,
+        "listings": 123
+      },
+      "bestOrder": {
+        "price": 12800,
+        "orders": 67,
+        "unitsWanted": 505198
+      },
+      "listings": 434,
+      "change24hPercent": -11.11,
+      "box": {
+        "price": 27000000,
+        "size": 1728,
+        "listings": 5
+      }
+    },
+    {
       "id": "43c1319f-492b-474c-8414-8137051947e3",
       "name": "Shard Potion of Haste (Unbreaking 1)",
       "url": "https://donut.auction/item/43c1319f-492b-474c-8414-8137051947e3",
-      "price": 6000000,
+      "price": 6100000,
       "single": {
-        "price": 6000000,
-        "listings": 36,
-        "cheapest": 5900000
+        "price": 6100000,
+        "listings": 45,
+        "cheapest": 5100000
       },
-      "listings": 36,
-      "change24hPercent": 50,
-      "salesPerDay": 550.37,
-      "volumePerDay": 2806911404
-    },
-    {
-      "id": "f13a38e0-6f86-427d-b103-b9c186bfa26b",
-      "name": "Heavy Core",
-      "url": "https://donut.auction/item/f13a38e0-6f86-427d-b103-b9c186bfa26b",
-      "price": 6200000,
-      "single": {
-        "price": 6200000,
-        "listings": 229,
-        "cheapest": 6100000
-      },
-      "stack": {
-        "price": 438000000,
-        "size": 64,
-        "listings": 8
-      },
-      "bestOrder": {
-        "price": 5200000,
-        "orders": 60,
-        "unitsWanted": 306345
-      },
-      "listings": 239,
-      "change24hPercent": -4.62,
-      "salesPerDay": 452.95,
-      "volumePerDay": 2757066475
+      "listings": 45,
+      "change24hPercent": 52.5,
+      "salesPerDay": 537.88,
+      "volumePerDay": 2743175836
     }
   ]
 }
